@@ -1,0 +1,1936 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2956 2821" width="2956" height="2821">
+  <defs>
+    <style>
+      .sheet-bg { fill: #ffffff; }
+      .sheet-title { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 34px; font-weight: 800; fill: #202124; }
+      .sheet-subtitle { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 500; fill: #5f6368; }
+      .card-bg { fill: #fafbfc; stroke: #e8eaed; stroke-width: 2; }
+      .layer-title { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 24px; font-weight: 700; fill: #202124; }
+      .layer-subtitle { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 500; fill: #5f6368; }
+      .case-outline { fill: #f4f5f7; stroke: #9aa0a6; stroke-width: 3; stroke-linejoin: round; }
+      .case-ridge { fill: none; stroke: #80868b; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+      .keycap { stroke: #3c4043; stroke-width: 2; }
+      .key-alpha { fill: #ffffff; }
+      .key-num { fill: #f8f9fa; }
+      .key-symbol { fill: #f1f3f4; }
+      .key-mod { fill: #e8eaed; }
+      .key-nav { fill: #e6f4ea; stroke: #1e8e3e; }
+      .key-layer { fill: #e8f0fe; stroke: #1967d2; }
+      .key-mouse { fill: #fef7e0; stroke: #ea8600; }
+      .key-trns { fill: #f8f9fa; stroke: #bdc1c6; stroke-dasharray: 3,2; }
+      .key-none { fill: #f1f3f4; stroke: #dadce0; }
+      .key-label { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #202124; text-anchor: middle; dominant-baseline: central; }
+      .key-label-sm { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #202124; text-anchor: middle; dominant-baseline: central; }
+      .key-label-muted { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #9aa0a6; text-anchor: middle; dominant-baseline: central; }
+      .key-sub { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 9.5px; font-weight: 600; fill: #5f6368; text-anchor: middle; dominant-baseline: central; }
+      .trackball-ring { fill: #e8eaed; stroke: #5f6368; stroke-width: 2.5; }
+      .trackball-ball { fill: #d2d5db; stroke: #80868b; stroke-width: 1.5; }
+      .legend-text { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 500; fill: #3c4043; dominant-baseline: central; }
+    </style>
+    <!-- Reusable Keyboard Base Geometry -->
+    <g id="chrumm-base">
+      <path class="case-outline" d="M 734.43,106.22 Q 738.40,106.72 742.37,106.22 L 1220.08,46.11 Q 1247.86,42.61 1253.68,70.00 L 1356.53,554.39 Q 1362.34,581.78 1335.90,590.99 L 945.17,727.05 Q 933.84,731.00 921.84,731.00 L 554.96,731.00 Q 542.96,731.00 531.63,727.05 L 58.42,562.27 Q 31.97,553.06 37.79,525.67 L 136.85,59.15 Q 142.66,31.76 170.44,35.25 Z" />
+      <g class="case-ridges">
+        <polyline class="case-ridge" points="342.0,396.4 628.0,462.2 676.4,452.4" />
+        <polyline class="case-ridge" points="800.4,452.4 848.8,462.2 1134.8,396.4" />
+      </g>
+      <g class="trackball">
+        <circle class="trackball-ring" cx="738.4" cy="531.8" r="100.7" />
+        <circle class="trackball-ball" cx="738.4" cy="531.8" r="79.9" />
+      </g>
+    </g>
+  </defs>
+
+  <!-- Background -->
+  <rect class="sheet-bg" x="0" y="0" width="2956" height="2821" />
+
+  <!-- Master Sheet Header -->
+  <g id="sheet-header" transform="translate(70, 52)">
+    <text class="sheet-title" x="0" y="0">Chrumm Trackball — Complete QMK Keymap Reference</text>
+    <text class="sheet-subtitle" x="0" y="30">68-Key Ergonomic Monoblock with Center Trackball • Layers: [RSTHD], [NUMPAD], [SYMBOLS], [SYSTEM], [GAMING], [MOUSE]</text>
+  </g>
+
+  <!-- Layer 0: [RSTHD] Base Layer (Row 1, Col 1) -->
+  <g id="layer-rsthd" transform="translate(50, 158)">
+    <rect class="card-bg" x="0" y="-48" width="1398" height="852" rx="18" ry="18" />
+    <g transform="translate(36, -12)">
+      <text class="layer-title" x="0" y="0">[RSTHD] Base Layer</text>
+      <text class="layer-subtitle" x="310" y="-2">Thumb vowel E • TT(NUMPAD) &amp; TT(SYMBOLS)</text>
+    </g>
+    <use href="#chrumm-base" />
+    <g class="keys">
+      <g transform="translate(177.2, 130.4) rotate(12.09)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">~</text>
+        <text class="key-label" x="0" y="7">`</text>
+      </g>
+      <g transform="translate(267.8, 149.4) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">)</text>
+        <text class="key-label" x="0" y="7">0</text>
+      </g>
+      <g transform="translate(428.6, 146.1) rotate(11.63)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">@</text>
+        <text class="key-label" x="0" y="7">2</text>
+      </g>
+      <g transform="translate(505.1, 134.6) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">#</text>
+        <text class="key-label" x="0" y="7">3</text>
+      </g>
+      <g transform="translate(972.7, 134.9) rotate(-11.31)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">*</text>
+        <text class="key-label" x="0" y="7">8</text>
+      </g>
+      <g transform="translate(1049.3, 146.3) rotate(-11.89)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">(</text>
+        <text class="key-label" x="0" y="7">9</text>
+      </g>
+      <g transform="translate(1211.0, 149.5) rotate(-11.98)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">RGui</text>
+      </g>
+      <g transform="translate(340.3, 164.7) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">!</text>
+        <text class="key-label" x="0" y="7">1</text>
+      </g>
+      <g transform="translate(569.3, 181.7) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">$</text>
+        <text class="key-label" x="0" y="7">4</text>
+      </g>
+      <g transform="translate(640.1, 197.4) rotate(11.89)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">%</text>
+        <text class="key-label" x="0" y="7">5</text>
+      </g>
+      <g transform="translate(837.6, 197.5) rotate(-11.31)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">^</text>
+        <text class="key-label" x="0" y="7">6</text>
+      </g>
+      <g transform="translate(908.7, 181.9) rotate(-11.63)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">&amp;</text>
+        <text class="key-label" x="0" y="7">7</text>
+      </g>
+      <g transform="translate(1138.6, 164.6) rotate(-11.89)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">)</text>
+        <text class="key-label" x="0" y="7">0</text>
+      </g>
+      <g transform="translate(161.8, 202.9) rotate(11.77)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Alt</text>
+      </g>
+      <g transform="translate(252.3, 221.8) rotate(11.77)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Tab</text>
+      </g>
+      <g transform="translate(324.8, 237.0) rotate(12.09)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">`</text>
+        <text class="key-label" x="0" y="7">/</text>
+      </g>
+      <g transform="translate(413.2, 218.6) rotate(11.69)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">C</text>
+      </g>
+      <g transform="translate(489.9, 207.2) rotate(11.31)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Y</text>
+      </g>
+      <g transform="translate(988.1, 207.3) rotate(-11.77)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">?</text>
+        <text class="key-label" x="0" y="7">,</text>
+      </g>
+      <g transform="translate(1064.9, 218.7) rotate(-11.98)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">:</text>
+        <text class="key-label" x="0" y="7">;</text>
+      </g>
+      <g transform="translate(1154.0, 237.1) rotate(-11.69)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">"</text>
+        <text class="key-label" x="0" y="7">'</text>
+      </g>
+      <g transform="translate(1226.5, 221.8) rotate(-11.89)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">+</text>
+        <text class="key-label" x="0" y="7">=</text>
+      </g>
+      <g transform="translate(146.5, 275.2) rotate(12.20)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Ctrl</text>
+      </g>
+      <g transform="translate(397.7, 290.9) rotate(11.77)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">S</text>
+      </g>
+      <g transform="translate(474.3, 279.5) rotate(11.77)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">T</text>
+      </g>
+      <g transform="translate(554.1, 254.2) rotate(11.31)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F</text>
+      </g>
+      <g transform="translate(624.7, 269.7) rotate(11.77)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">K</text>
+      </g>
+      <g transform="translate(853.1, 269.4) rotate(-12.53)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Z</text>
+      </g>
+      <g transform="translate(923.9, 254.3) rotate(-11.56)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">L</text>
+      </g>
+      <g transform="translate(1003.7, 279.7) rotate(-11.77)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">A</text>
+      </g>
+      <g transform="translate(1080.1, 291.1) rotate(-11.77)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">I</text>
+      </g>
+      <g transform="translate(236.9, 294.3) rotate(11.89)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Esc</text>
+      </g>
+      <g transform="translate(309.4, 309.5) rotate(11.77)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">R</text>
+      </g>
+      <g transform="translate(538.5, 326.7) rotate(11.31)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">H</text>
+      </g>
+      <g transform="translate(939.5, 326.7) rotate(-11.31)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">N</text>
+      </g>
+      <g transform="translate(1169.4, 309.4) rotate(-11.63)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">O</text>
+      </g>
+      <g transform="translate(1241.9, 294.2) rotate(-11.89)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">_</text>
+        <text class="key-label" x="0" y="7">-</text>
+      </g>
+      <g transform="translate(130.9, 347.7) rotate(12.09)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Shift</text>
+      </g>
+      <g transform="translate(221.5, 366.7) rotate(12.09)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">↑</text>
+      </g>
+      <g transform="translate(294.2, 381.9) rotate(12.01)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">J</text>
+      </g>
+      <g transform="translate(382.3, 363.4) rotate(11.77)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">V</text>
+      </g>
+      <g transform="translate(459.0, 352.1) rotate(11.77)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">G</text>
+      </g>
+      <g transform="translate(609.2, 342.2) rotate(11.77)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">D</text>
+      </g>
+      <g transform="translate(869.4, 343.2) rotate(-12.20)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">M</text>
+      </g>
+      <g transform="translate(1019.1, 352.1) rotate(-11.31)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">!</text>
+        <text class="key-label" x="0" y="7">.</text>
+      </g>
+      <g transform="translate(1095.8, 363.5) rotate(-11.31)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">U</text>
+      </g>
+      <g transform="translate(1184.9, 382.0) rotate(-12.09)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Q</text>
+      </g>
+      <g transform="translate(1257.3, 366.7) rotate(-11.89)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">|</text>
+        <text class="key-label" x="0" y="7">\</text>
+      </g>
+      <g transform="translate(133.7, 424.0) rotate(12.09)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">←</text>
+      </g>
+      <g transform="translate(523.1, 399.1) rotate(12.09)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">P</text>
+      </g>
+      <g transform="translate(593.8, 415.3) rotate(11.00)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">B</text>
+      </g>
+      <g transform="translate(884.3, 415.0) rotate(-12.09)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">X</text>
+      </g>
+      <g transform="translate(954.9, 399.2) rotate(-11.63)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">W</text>
+      </g>
+      <g transform="translate(206.2, 439.2) rotate(12.09)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">↓</text>
+      </g>
+      <g transform="translate(278.6, 454.2) rotate(11.98)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">→</text>
+      </g>
+      <g transform="translate(1236.4, 446.7) rotate(-11.77)">
+        <rect class="keycap key-layer" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TO</text>
+        <text class="key-label" x="0" y="7">Def</text>
+      </g>
+      <g transform="translate(463.7, 505.4) rotate(12.20)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Bksp</text>
+      </g>
+      <g transform="translate(1015.1, 505.3) rotate(-11.82)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Del</text>
+      </g>
+      <g transform="translate(550.4, 540.0) rotate(29.74)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">E</text>
+      </g>
+      <g transform="translate(928.7, 540.0) rotate(-29.90)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Space</text>
+      </g>
+      <g transform="translate(427.7, 584.1) rotate(11.89)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">SH</text>
+        <text class="key-label-sm" x="0" y="7">1-Shot</text>
+      </g>
+      <g transform="translate(623.8, 597.3) rotate(-42.14)">
+        <rect class="keycap key-layer" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TT</text>
+        <text class="key-label" x="0" y="7">NUM</text>
+      </g>
+      <g transform="translate(855.2, 597.3) rotate(41.99)">
+        <rect class="keycap key-layer" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TT</text>
+        <text class="key-label" x="0" y="7">SYM</text>
+      </g>
+      <g transform="translate(1049.3, 582.5) rotate(-11.89)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">SH</text>
+        <text class="key-label-sm" x="0" y="7">1-Shot</text>
+      </g>
+      <g transform="translate(514.5, 618.6) rotate(29.74)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Enter</text>
+      </g>
+      <g transform="translate(962.9, 616.9) rotate(-29.74)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Enter</text>
+      </g>
+      <g transform="translate(587.8, 675.9) rotate(-41.82)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Shift</text>
+      </g>
+      <g transform="translate(889.4, 674.3) rotate(41.99)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Shift</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Layer 1: [NUMPAD] Layer (Row 1, Col 2) -->
+  <g id="layer-numpad" transform="translate(1508, 158)">
+    <rect class="card-bg" x="0" y="-48" width="1398" height="852" rx="18" ry="18" />
+    <g transform="translate(36, -12)">
+      <text class="layer-title" x="0" y="0">[NUMPAD] Layer</text>
+      <text class="layer-subtitle" x="310" y="-2">Left numpad • Right nav &amp; dynamic macros</text>
+    </g>
+    <use href="#chrumm-base" />
+    <g class="keys">
+      <g transform="translate(177.2, 130.4) rotate(12.09)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">~</text>
+        <text class="key-label" x="0" y="7">`</text>
+      </g>
+      <g transform="translate(267.8, 149.4) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">)</text>
+        <text class="key-label" x="0" y="7">0</text>
+      </g>
+      <g transform="translate(428.6, 146.1) rotate(11.63)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">@</text>
+        <text class="key-label" x="0" y="7">2</text>
+      </g>
+      <g transform="translate(505.1, 134.6) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">#</text>
+        <text class="key-label" x="0" y="7">3</text>
+      </g>
+      <g transform="translate(972.7, 134.9) rotate(-11.31)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">*</text>
+        <text class="key-label" x="0" y="7">8</text>
+      </g>
+      <g transform="translate(1049.3, 146.3) rotate(-11.89)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">(</text>
+        <text class="key-label" x="0" y="7">9</text>
+      </g>
+      <g transform="translate(1211.0, 149.5) rotate(-11.98)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">RGui</text>
+      </g>
+      <g transform="translate(340.3, 164.7) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">!</text>
+        <text class="key-label" x="0" y="7">1</text>
+      </g>
+      <g transform="translate(569.3, 181.7) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">$</text>
+        <text class="key-label" x="0" y="7">4</text>
+      </g>
+      <g transform="translate(640.1, 197.4) rotate(11.89)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">%</text>
+        <text class="key-label" x="0" y="7">5</text>
+      </g>
+      <g transform="translate(837.6, 197.5) rotate(-11.31)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">^</text>
+        <text class="key-label" x="0" y="7">6</text>
+      </g>
+      <g transform="translate(908.7, 181.9) rotate(-11.63)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">&amp;</text>
+        <text class="key-label" x="0" y="7">7</text>
+      </g>
+      <g transform="translate(1138.6, 164.6) rotate(-11.89)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">)</text>
+        <text class="key-label" x="0" y="7">0</text>
+      </g>
+      <g transform="translate(161.8, 202.9) rotate(11.77)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Alt</text>
+      </g>
+      <g transform="translate(252.3, 221.8) rotate(11.77)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Tab</text>
+      </g>
+      <g transform="translate(324.8, 237.0) rotate(12.09)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">/</text>
+      </g>
+      <g transform="translate(413.2, 218.6) rotate(11.69)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">7</text>
+      </g>
+      <g transform="translate(489.9, 207.2) rotate(11.31)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">8</text>
+      </g>
+      <g transform="translate(988.1, 207.3) rotate(-11.77)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">↑</text>
+      </g>
+      <g transform="translate(1064.9, 218.7) rotate(-11.98)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TG</text>
+        <text class="key-label" x="0" y="7">)</text>
+      </g>
+      <g transform="translate(1154.0, 237.1) rotate(-11.69)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">"</text>
+        <text class="key-label" x="0" y="7">'</text>
+      </g>
+      <g transform="translate(1226.5, 221.8) rotate(-11.89)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">RAlt</text>
+      </g>
+      <g transform="translate(146.5, 275.2) rotate(12.20)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Ctrl</text>
+      </g>
+      <g transform="translate(397.7, 290.9) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">4</text>
+      </g>
+      <g transform="translate(474.3, 279.5) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">5</text>
+      </g>
+      <g transform="translate(554.1, 254.2) rotate(11.31)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">9</text>
+      </g>
+      <g transform="translate(624.7, 269.7) rotate(11.77)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label-sm" x="0" y="7">. / ,</text>
+      </g>
+      <g transform="translate(853.1, 269.4) rotate(-12.53)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">%</text>
+      </g>
+      <g transform="translate(923.9, 254.3) rotate(-11.56)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TG</text>
+        <text class="key-label" x="0" y="7">(</text>
+      </g>
+      <g transform="translate(1003.7, 279.7) rotate(-11.77)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">↓</text>
+      </g>
+      <g transform="translate(1080.1, 291.1) rotate(-11.77)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">→</text>
+      </g>
+      <g transform="translate(236.9, 294.3) rotate(11.89)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Esc</text>
+      </g>
+      <g transform="translate(309.4, 309.5) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">0</text>
+      </g>
+      <g transform="translate(538.5, 326.7) rotate(11.31)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">6</text>
+      </g>
+      <g transform="translate(939.5, 326.7) rotate(-11.31)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">←</text>
+      </g>
+      <g transform="translate(1169.4, 309.4) rotate(-11.63)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">PgUp</text>
+      </g>
+      <g transform="translate(1241.9, 294.2) rotate(-11.89)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">_</text>
+        <text class="key-label" x="0" y="7">-</text>
+      </g>
+      <g transform="translate(130.9, 347.7) rotate(12.09)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Shift</text>
+      </g>
+      <g transform="translate(221.5, 366.7) rotate(12.09)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">↑</text>
+      </g>
+      <g transform="translate(294.2, 381.9) rotate(12.01)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">*</text>
+      </g>
+      <g transform="translate(382.3, 363.4) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">1</text>
+      </g>
+      <g transform="translate(459.0, 352.1) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">2</text>
+      </g>
+      <g transform="translate(609.2, 342.2) rotate(11.77)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">+</text>
+      </g>
+      <g transform="translate(869.4, 343.2) rotate(-12.20)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Home</text>
+      </g>
+      <g transform="translate(1019.1, 352.1) rotate(-11.31)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">!</text>
+        <text class="key-label" x="0" y="7">.</text>
+      </g>
+      <g transform="translate(1095.8, 363.5) rotate(-11.31)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">Macro</text>
+        <text class="key-label-sm" x="0" y="7">Play 1</text>
+      </g>
+      <g transform="translate(1184.9, 382.0) rotate(-12.09)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">PgDn</text>
+      </g>
+      <g transform="translate(1257.3, 366.7) rotate(-11.89)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">RCtrl</text>
+      </g>
+      <g transform="translate(133.7, 424.0) rotate(12.09)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">←</text>
+      </g>
+      <g transform="translate(523.1, 399.1) rotate(12.09)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">3</text>
+      </g>
+      <g transform="translate(593.8, 415.3) rotate(11.00)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">-</text>
+      </g>
+      <g transform="translate(884.3, 415.0) rotate(-12.09)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">End</text>
+      </g>
+      <g transform="translate(954.9, 399.2) rotate(-11.63)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">Macro</text>
+        <text class="key-label-sm" x="0" y="7">Rec 1</text>
+      </g>
+      <g transform="translate(206.2, 439.2) rotate(12.09)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">↓</text>
+      </g>
+      <g transform="translate(278.6, 454.2) rotate(11.98)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">→</text>
+      </g>
+      <g transform="translate(1236.4, 446.7) rotate(-11.77)">
+        <rect class="keycap key-layer" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TO</text>
+        <text class="key-label" x="0" y="7">Def</text>
+      </g>
+      <g transform="translate(463.7, 505.4) rotate(12.20)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Bksp</text>
+      </g>
+      <g transform="translate(1015.1, 505.3) rotate(-11.82)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Del</text>
+      </g>
+      <g transform="translate(550.4, 540.0) rotate(29.74)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">E</text>
+      </g>
+      <g transform="translate(928.7, 540.0) rotate(-29.90)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Space</text>
+      </g>
+      <g transform="translate(427.7, 584.1) rotate(11.89)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">SH</text>
+        <text class="key-label-sm" x="0" y="7">1-Shot</text>
+      </g>
+      <g transform="translate(623.8, 597.3) rotate(-42.14)">
+        <rect class="keycap key-layer" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">LAYER</text>
+        <text class="key-label-sm" x="0" y="7">Active</text>
+      </g>
+      <g transform="translate(855.2, 597.3) rotate(41.99)">
+        <rect class="keycap key-layer" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TT</text>
+        <text class="key-label" x="0" y="7">SYM</text>
+      </g>
+      <g transform="translate(1049.3, 582.5) rotate(-11.89)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">SH</text>
+        <text class="key-label-sm" x="0" y="7">1-Shot</text>
+      </g>
+      <g transform="translate(514.5, 618.6) rotate(29.74)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label-sm" x="0" y="7">Enter</text>
+      </g>
+      <g transform="translate(962.9, 616.9) rotate(-29.74)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Enter</text>
+      </g>
+      <g transform="translate(587.8, 675.9) rotate(-41.82)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Shift</text>
+      </g>
+      <g transform="translate(889.4, 674.3) rotate(41.99)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Shift</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Layer 2: [SYMBOLS] Layer (Row 2, Col 1) -->
+  <g id="layer-symbols" transform="translate(50, 1050)">
+    <rect class="card-bg" x="0" y="-48" width="1398" height="852" rx="18" ry="18" />
+    <g transform="translate(36, -12)">
+      <text class="layer-title" x="0" y="0">[SYMBOLS] Layer</text>
+      <text class="layer-subtitle" x="310" y="-2">Home-row paired brackets • Programming symbols</text>
+    </g>
+    <use href="#chrumm-base" />
+    <g class="keys">
+      <g transform="translate(177.2, 130.4) rotate(12.09)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">~</text>
+        <text class="key-label" x="0" y="7">`</text>
+      </g>
+      <g transform="translate(267.8, 149.4) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">)</text>
+        <text class="key-label" x="0" y="7">0</text>
+      </g>
+      <g transform="translate(428.6, 146.1) rotate(11.63)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">@</text>
+        <text class="key-label" x="0" y="7">2</text>
+      </g>
+      <g transform="translate(505.1, 134.6) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">#</text>
+        <text class="key-label" x="0" y="7">3</text>
+      </g>
+      <g transform="translate(972.7, 134.9) rotate(-11.31)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">*</text>
+        <text class="key-label" x="0" y="7">8</text>
+      </g>
+      <g transform="translate(1049.3, 146.3) rotate(-11.89)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">(</text>
+        <text class="key-label" x="0" y="7">9</text>
+      </g>
+      <g transform="translate(1211.0, 149.5) rotate(-11.98)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">RGui</text>
+      </g>
+      <g transform="translate(340.3, 164.7) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">!</text>
+        <text class="key-label" x="0" y="7">1</text>
+      </g>
+      <g transform="translate(569.3, 181.7) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">$</text>
+        <text class="key-label" x="0" y="7">4</text>
+      </g>
+      <g transform="translate(640.1, 197.4) rotate(11.89)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">%</text>
+        <text class="key-label" x="0" y="7">5</text>
+      </g>
+      <g transform="translate(837.6, 197.5) rotate(-11.31)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">^</text>
+        <text class="key-label" x="0" y="7">6</text>
+      </g>
+      <g transform="translate(908.7, 181.9) rotate(-11.63)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">&amp;</text>
+        <text class="key-label" x="0" y="7">7</text>
+      </g>
+      <g transform="translate(1138.6, 164.6) rotate(-11.89)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">)</text>
+        <text class="key-label" x="0" y="7">0</text>
+      </g>
+      <g transform="translate(161.8, 202.9) rotate(11.77)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Alt</text>
+      </g>
+      <g transform="translate(252.3, 221.8) rotate(11.77)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Tab</text>
+      </g>
+      <g transform="translate(324.8, 237.0) rotate(12.09)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">/</text>
+      </g>
+      <g transform="translate(413.2, 218.6) rotate(11.69)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">&amp;</text>
+      </g>
+      <g transform="translate(489.9, 207.2) rotate(11.31)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">@</text>
+      </g>
+      <g transform="translate(988.1, 207.3) rotate(-11.77)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">,</text>
+        <text class="key-label" x="0" y="7">?</text>
+      </g>
+      <g transform="translate(1064.9, 218.7) rotate(-11.98)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">:</text>
+      </g>
+      <g transform="translate(1154.0, 237.1) rotate(-11.69)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">"</text>
+        <text class="key-label" x="0" y="7">'</text>
+      </g>
+      <g transform="translate(1226.5, 221.8) rotate(-11.89)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">+</text>
+      </g>
+      <g transform="translate(146.5, 275.2) rotate(12.20)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Ctrl</text>
+      </g>
+      <g transform="translate(397.7, 290.9) rotate(11.77)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TG</text>
+        <text class="key-label" x="0" y="7">[</text>
+      </g>
+      <g transform="translate(474.3, 279.5) rotate(11.77)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TG</text>
+        <text class="key-label" x="0" y="7">(</text>
+      </g>
+      <g transform="translate(554.1, 254.2) rotate(11.31)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">#</text>
+      </g>
+      <g transform="translate(624.7, 269.7) rotate(11.77)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">$</text>
+      </g>
+      <g transform="translate(853.1, 269.4) rotate(-12.53)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">%</text>
+      </g>
+      <g transform="translate(923.9, 254.3) rotate(-11.56)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">^</text>
+      </g>
+      <g transform="translate(1003.7, 279.7) rotate(-11.77)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TG</text>
+        <text class="key-label" x="0" y="7">)</text>
+      </g>
+      <g transform="translate(1080.1, 291.1) rotate(-11.77)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TG</text>
+        <text class="key-label" x="0" y="7">]</text>
+      </g>
+      <g transform="translate(236.9, 294.3) rotate(11.89)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Esc</text>
+      </g>
+      <g transform="translate(309.4, 309.5) rotate(11.77)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TG</text>
+        <text class="key-label-sm" x="0" y="7">&lt;</text>
+      </g>
+      <g transform="translate(538.5, 326.7) rotate(11.31)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TG</text>
+        <text class="key-label" x="0" y="7">{</text>
+      </g>
+      <g transform="translate(939.5, 326.7) rotate(-11.31)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TG</text>
+        <text class="key-label" x="0" y="7">}</text>
+      </g>
+      <g transform="translate(1169.4, 309.4) rotate(-11.63)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TG</text>
+        <text class="key-label-sm" x="0" y="7">&gt;</text>
+      </g>
+      <g transform="translate(1241.9, 294.2) rotate(-11.89)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">_</text>
+      </g>
+      <g transform="translate(130.9, 347.7) rotate(12.09)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Shift</text>
+      </g>
+      <g transform="translate(221.5, 366.7) rotate(12.09)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">↑</text>
+      </g>
+      <g transform="translate(294.2, 381.9) rotate(12.01)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">|</text>
+        <text class="key-label" x="0" y="7">\</text>
+      </g>
+      <g transform="translate(382.3, 363.4) rotate(11.77)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">-</text>
+      </g>
+      <g transform="translate(459.0, 352.1) rotate(11.77)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">+</text>
+      </g>
+      <g transform="translate(609.2, 342.2) rotate(11.77)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">~</text>
+      </g>
+      <g transform="translate(869.4, 343.2) rotate(-12.20)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">~</text>
+        <text class="key-label" x="0" y="7">`</text>
+      </g>
+      <g transform="translate(1019.1, 352.1) rotate(-11.31)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">.</text>
+        <text class="key-label" x="0" y="7">!</text>
+      </g>
+      <g transform="translate(1095.8, 363.5) rotate(-11.31)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">:</text>
+        <text class="key-label" x="0" y="7">;</text>
+      </g>
+      <g transform="translate(1184.9, 382.0) rotate(-12.09)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">"</text>
+        <text class="key-label" x="0" y="7">'</text>
+      </g>
+      <g transform="translate(1257.3, 366.7) rotate(-11.89)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">|</text>
+        <text class="key-label" x="0" y="7">\</text>
+      </g>
+      <g transform="translate(133.7, 424.0) rotate(12.09)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">←</text>
+      </g>
+      <g transform="translate(523.1, 399.1) rotate(12.09)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">*</text>
+      </g>
+      <g transform="translate(593.8, 415.3) rotate(11.00)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">|</text>
+      </g>
+      <g transform="translate(884.3, 415.0) rotate(-12.09)">
+        <rect class="keycap key-none" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">✕</text>
+      </g>
+      <g transform="translate(954.9, 399.2) rotate(-11.63)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">|</text>
+      </g>
+      <g transform="translate(206.2, 439.2) rotate(12.09)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">↓</text>
+      </g>
+      <g transform="translate(278.6, 454.2) rotate(11.98)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">→</text>
+      </g>
+      <g transform="translate(1236.4, 446.7) rotate(-11.77)">
+        <rect class="keycap key-layer" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TO</text>
+        <text class="key-label" x="0" y="7">Def</text>
+      </g>
+      <g transform="translate(463.7, 505.4) rotate(12.20)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Bksp</text>
+      </g>
+      <g transform="translate(1015.1, 505.3) rotate(-11.82)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Del</text>
+      </g>
+      <g transform="translate(550.4, 540.0) rotate(29.74)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">+</text>
+        <text class="key-label" x="0" y="7">=</text>
+      </g>
+      <g transform="translate(928.7, 540.0) rotate(-29.90)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Space</text>
+      </g>
+      <g transform="translate(427.7, 584.1) rotate(11.89)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">SH</text>
+        <text class="key-label-sm" x="0" y="7">1-Shot</text>
+      </g>
+      <g transform="translate(623.8, 597.3) rotate(-42.14)">
+        <rect class="keycap key-layer" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TT</text>
+        <text class="key-label" x="0" y="7">SYS</text>
+      </g>
+      <g transform="translate(855.2, 597.3) rotate(41.99)">
+        <rect class="keycap key-layer" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">LAYER</text>
+        <text class="key-label-sm" x="0" y="7">Active</text>
+      </g>
+      <g transform="translate(1049.3, 582.5) rotate(-11.89)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">SH</text>
+        <text class="key-label-sm" x="0" y="7">1-Shot</text>
+      </g>
+      <g transform="translate(514.5, 618.6) rotate(29.74)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label-sm" x="0" y="7">Enter</text>
+      </g>
+      <g transform="translate(962.9, 616.9) rotate(-29.74)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Enter</text>
+      </g>
+      <g transform="translate(587.8, 675.9) rotate(-41.82)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Shift</text>
+      </g>
+      <g transform="translate(889.4, 674.3) rotate(41.99)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Shift</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Layer 3: [SYSTEM] Layer (Row 2, Col 2) -->
+  <g id="layer-system" transform="translate(1508, 1050)">
+    <rect class="card-bg" x="0" y="-48" width="1398" height="852" rx="18" ry="18" />
+    <g transform="translate(36, -12)">
+      <text class="layer-title" x="0" y="0">[SYSTEM] Layer</text>
+      <text class="layer-subtitle" x="310" y="-2">F1–F12 • Volume/media &amp; TD(ENTER_GAMING)</text>
+    </g>
+    <use href="#chrumm-base" />
+    <g class="keys">
+      <g transform="translate(177.2, 130.4) rotate(12.09)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Esc</text>
+      </g>
+      <g transform="translate(267.8, 149.4) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F1</text>
+      </g>
+      <g transform="translate(428.6, 146.1) rotate(11.63)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F3</text>
+      </g>
+      <g transform="translate(505.1, 134.6) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F4</text>
+      </g>
+      <g transform="translate(972.7, 134.9) rotate(-11.31)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F9</text>
+      </g>
+      <g transform="translate(1049.3, 146.3) rotate(-11.89)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F10</text>
+      </g>
+      <g transform="translate(1211.0, 149.5) rotate(-11.98)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F12</text>
+      </g>
+      <g transform="translate(340.3, 164.7) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F2</text>
+      </g>
+      <g transform="translate(569.3, 181.7) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F5</text>
+      </g>
+      <g transform="translate(640.1, 197.4) rotate(11.89)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F6</text>
+      </g>
+      <g transform="translate(837.6, 197.5) rotate(-11.31)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F7</text>
+      </g>
+      <g transform="translate(908.7, 181.9) rotate(-11.63)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F8</text>
+      </g>
+      <g transform="translate(1138.6, 164.6) rotate(-11.89)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F11</text>
+      </g>
+      <g transform="translate(161.8, 202.9) rotate(11.77)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Alt</text>
+      </g>
+      <g transform="translate(252.3, 221.8) rotate(11.77)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Tab</text>
+      </g>
+      <g transform="translate(324.8, 237.0) rotate(12.09)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">/</text>
+      </g>
+      <g transform="translate(413.2, 218.6) rotate(11.69)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">7</text>
+      </g>
+      <g transform="translate(489.9, 207.2) rotate(11.31)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">8</text>
+      </g>
+      <g transform="translate(988.1, 207.3) rotate(-11.77)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">↑</text>
+      </g>
+      <g transform="translate(1064.9, 218.7) rotate(-11.98)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TG</text>
+        <text class="key-label" x="0" y="7">)</text>
+      </g>
+      <g transform="translate(1154.0, 237.1) rotate(-11.69)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">"</text>
+        <text class="key-label" x="0" y="7">'</text>
+      </g>
+      <g transform="translate(1226.5, 221.8) rotate(-11.89)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">RAlt</text>
+      </g>
+      <g transform="translate(146.5, 275.2) rotate(12.20)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Ctrl</text>
+      </g>
+      <g transform="translate(397.7, 290.9) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">4</text>
+      </g>
+      <g transform="translate(474.3, 279.5) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">5</text>
+      </g>
+      <g transform="translate(554.1, 254.2) rotate(11.31)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">9</text>
+      </g>
+      <g transform="translate(624.7, 269.7) rotate(11.77)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Vol +</text>
+      </g>
+      <g transform="translate(853.1, 269.4) rotate(-12.53)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">%</text>
+      </g>
+      <g transform="translate(923.9, 254.3) rotate(-11.56)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TG</text>
+        <text class="key-label" x="0" y="7">(</text>
+      </g>
+      <g transform="translate(1003.7, 279.7) rotate(-11.77)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">↓</text>
+      </g>
+      <g transform="translate(1080.1, 291.1) rotate(-11.77)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">→</text>
+      </g>
+      <g transform="translate(236.9, 294.3) rotate(11.89)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Esc</text>
+      </g>
+      <g transform="translate(309.4, 309.5) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">0</text>
+      </g>
+      <g transform="translate(538.5, 326.7) rotate(11.31)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">6</text>
+      </g>
+      <g transform="translate(939.5, 326.7) rotate(-11.31)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">←</text>
+      </g>
+      <g transform="translate(1169.4, 309.4) rotate(-11.63)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">PgUp</text>
+      </g>
+      <g transform="translate(1241.9, 294.2) rotate(-11.89)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">_</text>
+        <text class="key-label" x="0" y="7">-</text>
+      </g>
+      <g transform="translate(130.9, 347.7) rotate(12.09)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Shift</text>
+      </g>
+      <g transform="translate(221.5, 366.7) rotate(12.09)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">↑</text>
+      </g>
+      <g transform="translate(294.2, 381.9) rotate(12.01)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">*</text>
+      </g>
+      <g transform="translate(382.3, 363.4) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">1</text>
+      </g>
+      <g transform="translate(459.0, 352.1) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">2</text>
+      </g>
+      <g transform="translate(609.2, 342.2) rotate(11.77)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Vol -</text>
+      </g>
+      <g transform="translate(869.4, 343.2) rotate(-12.20)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Home</text>
+      </g>
+      <g transform="translate(1019.1, 352.1) rotate(-11.31)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">!</text>
+        <text class="key-label" x="0" y="7">.</text>
+      </g>
+      <g transform="translate(1095.8, 363.5) rotate(-11.31)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">Macro</text>
+        <text class="key-label-sm" x="0" y="7">Play 1</text>
+      </g>
+      <g transform="translate(1184.9, 382.0) rotate(-12.09)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">PgDn</text>
+      </g>
+      <g transform="translate(1257.3, 366.7) rotate(-11.89)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">RCtrl</text>
+      </g>
+      <g transform="translate(133.7, 424.0) rotate(12.09)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">←</text>
+      </g>
+      <g transform="translate(523.1, 399.1) rotate(12.09)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">3</text>
+      </g>
+      <g transform="translate(593.8, 415.3) rotate(11.00)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Mute</text>
+      </g>
+      <g transform="translate(884.3, 415.0) rotate(-12.09)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">End</text>
+      </g>
+      <g transform="translate(954.9, 399.2) rotate(-11.63)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">Macro</text>
+        <text class="key-label-sm" x="0" y="7">Rec 1</text>
+      </g>
+      <g transform="translate(206.2, 439.2) rotate(12.09)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">↓</text>
+      </g>
+      <g transform="translate(278.6, 454.2) rotate(11.98)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">→</text>
+      </g>
+      <g transform="translate(1236.4, 446.7) rotate(-11.77)">
+        <rect class="keycap key-layer" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TD</text>
+        <text class="key-label-sm" x="0" y="7">GAME</text>
+      </g>
+      <g transform="translate(463.7, 505.4) rotate(12.20)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Bksp</text>
+      </g>
+      <g transform="translate(1015.1, 505.3) rotate(-11.82)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Del</text>
+      </g>
+      <g transform="translate(550.4, 540.0) rotate(29.74)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Play/‖</text>
+      </g>
+      <g transform="translate(928.7, 540.0) rotate(-29.90)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Space</text>
+      </g>
+      <g transform="translate(427.7, 584.1) rotate(11.89)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">SH</text>
+        <text class="key-label-sm" x="0" y="7">1-Shot</text>
+      </g>
+      <g transform="translate(623.8, 597.3) rotate(-42.14)">
+        <rect class="keycap key-layer" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TO</text>
+        <text class="key-label-sm" x="0" y="7">RSTHD</text>
+      </g>
+      <g transform="translate(855.2, 597.3) rotate(41.99)">
+        <rect class="keycap key-none" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">✕</text>
+      </g>
+      <g transform="translate(1049.3, 582.5) rotate(-11.89)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">SH</text>
+        <text class="key-label-sm" x="0" y="7">1-Shot</text>
+      </g>
+      <g transform="translate(514.5, 618.6) rotate(29.74)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label-sm" x="0" y="7">Enter</text>
+      </g>
+      <g transform="translate(962.9, 616.9) rotate(-29.74)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Enter</text>
+      </g>
+      <g transform="translate(587.8, 675.9) rotate(-41.82)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Shift</text>
+      </g>
+      <g transform="translate(889.4, 674.3) rotate(41.99)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Shift</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Layer 4: [GAMING] Layer (Row 3, Col 1) -->
+  <g id="layer-gaming" transform="translate(50, 1942)">
+    <rect class="card-bg" x="0" y="-48" width="1398" height="852" rx="18" ry="18" />
+    <g transform="translate(36, -12)">
+      <text class="layer-title" x="0" y="0">[GAMING] Layer</text>
+      <text class="layer-subtitle" x="310" y="-2">Left WASD • Right F1–F12 &amp; trackball buttons</text>
+    </g>
+    <use href="#chrumm-base" />
+    <g class="keys">
+      <g transform="translate(177.2, 130.4) rotate(12.09)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Esc</text>
+      </g>
+      <g transform="translate(267.8, 149.4) rotate(11.77)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">~</text>
+        <text class="key-label" x="0" y="7">`</text>
+      </g>
+      <g transform="translate(428.6, 146.1) rotate(11.63)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">!</text>
+        <text class="key-label" x="0" y="7">1</text>
+      </g>
+      <g transform="translate(505.1, 134.6) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">@</text>
+        <text class="key-label" x="0" y="7">2</text>
+      </g>
+      <g transform="translate(972.7, 134.9) rotate(-11.31)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">&amp;</text>
+        <text class="key-label" x="0" y="7">7</text>
+      </g>
+      <g transform="translate(1049.3, 146.3) rotate(-11.89)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">*</text>
+        <text class="key-label" x="0" y="7">8</text>
+      </g>
+      <g transform="translate(1211.0, 149.5) rotate(-11.98)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">RGui</text>
+      </g>
+      <g transform="translate(340.3, 164.7) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">)</text>
+        <text class="key-label" x="0" y="7">0</text>
+      </g>
+      <g transform="translate(569.3, 181.7) rotate(11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">#</text>
+        <text class="key-label" x="0" y="7">3</text>
+      </g>
+      <g transform="translate(640.1, 197.4) rotate(11.89)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">$</text>
+        <text class="key-label" x="0" y="7">4</text>
+      </g>
+      <g transform="translate(837.6, 197.5) rotate(-11.31)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">%</text>
+        <text class="key-label" x="0" y="7">5</text>
+      </g>
+      <g transform="translate(908.7, 181.9) rotate(-11.63)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">^</text>
+        <text class="key-label" x="0" y="7">6</text>
+      </g>
+      <g transform="translate(1138.6, 164.6) rotate(-11.89)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">(</text>
+        <text class="key-label" x="0" y="7">9</text>
+      </g>
+      <g transform="translate(161.8, 202.9) rotate(11.77)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Alt</text>
+      </g>
+      <g transform="translate(252.3, 221.8) rotate(11.77)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">G</text>
+      </g>
+      <g transform="translate(324.8, 237.0) rotate(12.09)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Tab</text>
+      </g>
+      <g transform="translate(413.2, 218.6) rotate(11.69)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Q</text>
+      </g>
+      <g transform="translate(489.9, 207.2) rotate(11.31)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">W</text>
+      </g>
+      <g transform="translate(988.1, 207.3) rotate(-11.77)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F3</text>
+      </g>
+      <g transform="translate(1064.9, 218.7) rotate(-11.98)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F4</text>
+      </g>
+      <g transform="translate(1154.0, 237.1) rotate(-11.69)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F5</text>
+      </g>
+      <g transform="translate(1226.5, 221.8) rotate(-11.89)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F6</text>
+      </g>
+      <g transform="translate(146.5, 275.2) rotate(12.20)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Ctrl</text>
+      </g>
+      <g transform="translate(397.7, 290.9) rotate(11.77)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">A</text>
+      </g>
+      <g transform="translate(474.3, 279.5) rotate(11.77)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">S</text>
+      </g>
+      <g transform="translate(554.1, 254.2) rotate(11.31)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">E</text>
+      </g>
+      <g transform="translate(624.7, 269.7) rotate(11.77)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">T</text>
+      </g>
+      <g transform="translate(853.1, 269.4) rotate(-12.53)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F1</text>
+      </g>
+      <g transform="translate(923.9, 254.3) rotate(-11.56)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F2</text>
+      </g>
+      <g transform="translate(1003.7, 279.7) rotate(-11.77)">
+        <rect class="keycap key-mouse" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">Left</text>
+        <text class="key-label-sm" x="0" y="7">Btn 1</text>
+      </g>
+      <g transform="translate(1080.1, 291.1) rotate(-11.77)">
+        <rect class="keycap key-mouse" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">Mid</text>
+        <text class="key-label-sm" x="0" y="7">Btn 3</text>
+      </g>
+      <g transform="translate(236.9, 294.3) rotate(11.89)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">I</text>
+      </g>
+      <g transform="translate(309.4, 309.5) rotate(11.77)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Shift</text>
+      </g>
+      <g transform="translate(538.5, 326.7) rotate(11.31)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">D</text>
+      </g>
+      <g transform="translate(939.5, 326.7) rotate(-11.31)">
+        <rect class="keycap key-mouse" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">Right</text>
+        <text class="key-label-sm" x="0" y="7">Btn 2</text>
+      </g>
+      <g transform="translate(1169.4, 309.4) rotate(-11.63)">
+        <rect class="keycap key-mouse" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">Drag</text>
+        <text class="key-label-sm" x="0" y="7">Scroll</text>
+      </g>
+      <g transform="translate(1241.9, 294.2) rotate(-11.89)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">RCtrl</text>
+      </g>
+      <g transform="translate(130.9, 347.7) rotate(12.09)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Shift</text>
+      </g>
+      <g transform="translate(221.5, 366.7) rotate(12.09)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">↑</text>
+      </g>
+      <g transform="translate(294.2, 381.9) rotate(12.01)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Ctrl</text>
+      </g>
+      <g transform="translate(382.3, 363.4) rotate(11.77)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Z</text>
+      </g>
+      <g transform="translate(459.0, 352.1) rotate(11.77)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">X</text>
+      </g>
+      <g transform="translate(609.2, 342.2) rotate(11.77)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F</text>
+      </g>
+      <g transform="translate(869.4, 343.2) rotate(-12.20)">
+        <rect class="keycap key-mouse" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">Drag</text>
+        <text class="key-label-sm" x="0" y="7">Scroll</text>
+      </g>
+      <g transform="translate(1019.1, 352.1) rotate(-11.31)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F9</text>
+      </g>
+      <g transform="translate(1095.8, 363.5) rotate(-11.31)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F10</text>
+      </g>
+      <g transform="translate(1184.9, 382.0) rotate(-12.09)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F11</text>
+      </g>
+      <g transform="translate(1257.3, 366.7) rotate(-11.89)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F12</text>
+      </g>
+      <g transform="translate(133.7, 424.0) rotate(12.09)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">←</text>
+      </g>
+      <g transform="translate(523.1, 399.1) rotate(12.09)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">C</text>
+      </g>
+      <g transform="translate(593.8, 415.3) rotate(11.00)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">V</text>
+      </g>
+      <g transform="translate(884.3, 415.0) rotate(-12.09)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F7</text>
+      </g>
+      <g transform="translate(954.9, 399.2) rotate(-11.63)">
+        <rect class="keycap key-num" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">F8</text>
+      </g>
+      <g transform="translate(206.2, 439.2) rotate(12.09)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">↓</text>
+      </g>
+      <g transform="translate(278.6, 454.2) rotate(11.98)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">→</text>
+      </g>
+      <g transform="translate(1236.4, 446.7) rotate(-11.77)">
+        <rect class="keycap key-layer" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TD</text>
+        <text class="key-label-sm" x="0" y="7">RSTHD</text>
+      </g>
+      <g transform="translate(463.7, 505.4) rotate(12.20)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Bksp</text>
+      </g>
+      <g transform="translate(1015.1, 505.3) rotate(-11.82)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Del</text>
+      </g>
+      <g transform="translate(550.4, 540.0) rotate(29.74)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Space</text>
+      </g>
+      <g transform="translate(928.7, 540.0) rotate(-29.90)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Space</text>
+      </g>
+      <g transform="translate(427.7, 584.1) rotate(11.89)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">SH</text>
+        <text class="key-label-sm" x="0" y="7">1-Shot</text>
+      </g>
+      <g transform="translate(623.8, 597.3) rotate(-42.14)">
+        <rect class="keycap key-layer" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TT</text>
+        <text class="key-label" x="0" y="7">NUM</text>
+      </g>
+      <g transform="translate(855.2, 597.3) rotate(41.99)">
+        <rect class="keycap key-layer" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TT</text>
+        <text class="key-label" x="0" y="7">SYM</text>
+      </g>
+      <g transform="translate(1049.3, 582.5) rotate(-11.89)">
+        <rect class="keycap key-layer" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TT</text>
+        <text class="key-label-sm" x="0" y="7">RSTHD</text>
+      </g>
+      <g transform="translate(514.5, 618.6) rotate(29.74)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label-sm" x="0" y="7">Enter</text>
+      </g>
+      <g transform="translate(962.9, 616.9) rotate(-29.74)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Enter</text>
+      </g>
+      <g transform="translate(587.8, 675.9) rotate(-41.82)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Shift</text>
+      </g>
+      <g transform="translate(889.4, 674.3) rotate(41.99)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Shift</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Layer 5: [MOUSE] Layer (Row 3, Col 2) -->
+  <g id="layer-mouse" transform="translate(1508, 1942)">
+    <rect class="card-bg" x="0" y="-48" width="1398" height="852" rx="18" ry="18" />
+    <g transform="translate(36, -12)">
+      <text class="layer-title" x="0" y="0">[MOUSE] Layer</text>
+      <text class="layer-subtitle" x="310" y="-2">Ambidextrous mouse buttons &amp; drag scroll</text>
+    </g>
+    <use href="#chrumm-base" />
+    <g class="keys">
+      <g transform="translate(177.2, 130.4) rotate(12.09)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(267.8, 149.4) rotate(11.77)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(428.6, 146.1) rotate(11.63)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(505.1, 134.6) rotate(11.77)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(972.7, 134.9) rotate(-11.31)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(1049.3, 146.3) rotate(-11.89)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(1211.0, 149.5) rotate(-11.98)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(340.3, 164.7) rotate(11.77)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(569.3, 181.7) rotate(11.77)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(640.1, 197.4) rotate(11.89)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(837.6, 197.5) rotate(-11.31)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(908.7, 181.9) rotate(-11.63)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(1138.6, 164.6) rotate(-11.89)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(161.8, 202.9) rotate(11.77)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(252.3, 221.8) rotate(11.77)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(324.8, 237.0) rotate(12.09)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(413.2, 218.6) rotate(11.69)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(489.9, 207.2) rotate(11.31)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(988.1, 207.3) rotate(-11.77)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(1064.9, 218.7) rotate(-11.98)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(1154.0, 237.1) rotate(-11.69)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(1226.5, 221.8) rotate(-11.89)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(146.5, 275.2) rotate(12.20)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(397.7, 290.9) rotate(11.77)">
+        <rect class="keycap key-mouse" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">Mid</text>
+        <text class="key-label-sm" x="0" y="7">Btn 3</text>
+      </g>
+      <g transform="translate(474.3, 279.5) rotate(11.77)">
+        <rect class="keycap key-mouse" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">Left</text>
+        <text class="key-label-sm" x="0" y="7">Btn 1</text>
+      </g>
+      <g transform="translate(554.1, 254.2) rotate(11.31)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(624.7, 269.7) rotate(11.77)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(853.1, 269.4) rotate(-12.53)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(923.9, 254.3) rotate(-11.56)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(1003.7, 279.7) rotate(-11.77)">
+        <rect class="keycap key-mouse" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">Left</text>
+        <text class="key-label-sm" x="0" y="7">Btn 1</text>
+      </g>
+      <g transform="translate(1080.1, 291.1) rotate(-11.77)">
+        <rect class="keycap key-mouse" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">Mid</text>
+        <text class="key-label-sm" x="0" y="7">Btn 3</text>
+      </g>
+      <g transform="translate(236.9, 294.3) rotate(11.89)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(309.4, 309.5) rotate(11.77)">
+        <rect class="keycap key-mouse" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">Drag</text>
+        <text class="key-label-sm" x="0" y="7">Scroll</text>
+      </g>
+      <g transform="translate(538.5, 326.7) rotate(11.31)">
+        <rect class="keycap key-mouse" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">Right</text>
+        <text class="key-label-sm" x="0" y="7">Btn 2</text>
+      </g>
+      <g transform="translate(939.5, 326.7) rotate(-11.31)">
+        <rect class="keycap key-mouse" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">Right</text>
+        <text class="key-label-sm" x="0" y="7">Btn 2</text>
+      </g>
+      <g transform="translate(1169.4, 309.4) rotate(-11.63)">
+        <rect class="keycap key-mouse" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">Drag</text>
+        <text class="key-label-sm" x="0" y="7">Scroll</text>
+      </g>
+      <g transform="translate(1241.9, 294.2) rotate(-11.89)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(130.9, 347.7) rotate(12.09)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(221.5, 366.7) rotate(12.09)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">↑</text>
+      </g>
+      <g transform="translate(294.2, 381.9) rotate(12.01)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(382.3, 363.4) rotate(11.77)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(459.0, 352.1) rotate(11.77)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(609.2, 342.2) rotate(11.77)">
+        <rect class="keycap key-mouse" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">Drag</text>
+        <text class="key-label-sm" x="0" y="7">Scroll</text>
+      </g>
+      <g transform="translate(869.4, 343.2) rotate(-12.20)">
+        <rect class="keycap key-mouse" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">Drag</text>
+        <text class="key-label-sm" x="0" y="7">Scroll</text>
+      </g>
+      <g transform="translate(1019.1, 352.1) rotate(-11.31)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(1095.8, 363.5) rotate(-11.31)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(1184.9, 382.0) rotate(-12.09)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(1257.3, 366.7) rotate(-11.89)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(133.7, 424.0) rotate(12.09)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">←</text>
+      </g>
+      <g transform="translate(523.1, 399.1) rotate(12.09)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(593.8, 415.3) rotate(11.00)">
+        <rect class="keycap key-symbol" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">-</text>
+      </g>
+      <g transform="translate(884.3, 415.0) rotate(-12.09)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(954.9, 399.2) rotate(-11.63)">
+        <rect class="keycap key-trns" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">▽</text>
+      </g>
+      <g transform="translate(206.2, 439.2) rotate(12.09)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">↓</text>
+      </g>
+      <g transform="translate(278.6, 454.2) rotate(11.98)">
+        <rect class="keycap key-nav" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">→</text>
+      </g>
+      <g transform="translate(1236.4, 446.7) rotate(-11.77)">
+        <rect class="keycap key-layer" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">TO</text>
+        <text class="key-label" x="0" y="7">Def</text>
+      </g>
+      <g transform="translate(463.7, 505.4) rotate(12.20)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Bksp</text>
+      </g>
+      <g transform="translate(1015.1, 505.3) rotate(-11.82)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label" x="0" y="0">Del</text>
+      </g>
+      <g transform="translate(550.4, 540.0) rotate(29.74)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Space</text>
+      </g>
+      <g transform="translate(928.7, 540.0) rotate(-29.90)">
+        <rect class="keycap key-alpha" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Space</text>
+      </g>
+      <g transform="translate(427.7, 584.1) rotate(11.89)">
+        <rect class="keycap key-none" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">✕</text>
+      </g>
+      <g transform="translate(623.8, 597.3) rotate(-42.14)">
+        <rect class="keycap key-none" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">✕</text>
+      </g>
+      <g transform="translate(855.2, 597.3) rotate(41.99)">
+        <rect class="keycap key-none" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">✕</text>
+      </g>
+      <g transform="translate(1049.3, 582.5) rotate(-11.89)">
+        <rect class="keycap key-none" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-muted" x="0" y="0">✕</text>
+      </g>
+      <g transform="translate(514.5, 618.6) rotate(29.74)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label-sm" x="0" y="7">Enter</text>
+      </g>
+      <g transform="translate(962.9, 616.9) rotate(-29.74)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Enter</text>
+      </g>
+      <g transform="translate(587.8, 675.9) rotate(-41.82)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Shift</text>
+      </g>
+      <g transform="translate(889.4, 674.3) rotate(41.99)">
+        <rect class="keycap key-mod" x="-27.0" y="-27.0" width="54.0" height="54.0" rx="6" ry="6" />
+        <text class="key-label-sm" x="0" y="0">Shift</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Master Color Legend -->
+  <g id="master-legend" transform="translate(70, 2785)">
+    <rect class="keycap key-alpha" x="0" y="-11" width="22" height="22" rx="4" />
+    <text class="legend-text" x="30" y="0">Alpha / Space</text>
+    <rect class="keycap key-num" x="175" y="-11" width="22" height="22" rx="4" />
+    <text class="legend-text" x="205" y="0">Numbers / F-Keys</text>
+    <rect class="keycap key-symbol" x="380" y="-11" width="22" height="22" rx="4" />
+    <text class="legend-text" x="410" y="0">Symbols</text>
+    <rect class="keycap key-mod" x="520" y="-11" width="22" height="22" rx="4" />
+    <text class="legend-text" x="550" y="0">Modifiers / Media / Macros</text>
+    <rect class="keycap key-nav" x="795" y="-11" width="22" height="22" rx="4" />
+    <text class="legend-text" x="825" y="0">Navigation</text>
+    <rect class="keycap key-layer" x="955" y="-11" width="22" height="22" rx="4" />
+    <text class="legend-text" x="985" y="0">Layer Switch</text>
+    <rect class="keycap key-mouse" x="1130" y="-11" width="22" height="22" rx="4" />
+    <text class="legend-text" x="1160" y="0">Mouse / Scroll</text>
+    <rect class="keycap key-trns" x="1320" y="-11" width="22" height="22" rx="4" />
+    <text class="legend-text" x="1350" y="0">Transparent (▽)</text>
+  </g>
+</svg>
