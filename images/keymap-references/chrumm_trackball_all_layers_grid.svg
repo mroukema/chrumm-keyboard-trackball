@@ -685,7 +685,7 @@
       <text class="layer-subtitle" x="310" y="-2">Home-row paired brackets • Programming symbols</text>
     </g>
     <use href="#chrumm-base" />
-    <g class="keys">
+    <g id="keys">
       <g id="key-00" data-side="L" data-kc="KC_GRAVE" transform="translate(198.3, 125.2) rotate(11.70)">
         <rect class="keycap key-symbol" x="-42.0" y="-28.0" width="84.0" height="56.0" rx="6" ry="6" />
         <text class="key-sub" x="0" y="-12">~</text>
@@ -806,12 +806,12 @@
       </g>
       <g id="key-26" data-side="L" data-kc="KC_TG_LBRC" transform="translate(421.8, 289.9) rotate(11.70)">
         <rect class="keycap key-symbol" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-        <text class="key-sub" x="0" y="-12">TG</text>
+        <text class="key-sub" x="0" y="-12">]</text>
         <text class="key-label" x="0" y="7">[</text>
       </g>
       <g id="key-27" data-side="L" data-kc="KC_TG_LPRN" transform="translate(501.8, 276.9) rotate(11.70)">
         <rect class="keycap key-symbol" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-        <text class="key-sub" x="0" y="-12">TG</text>
+        <text class="key-sub" x="0" y="-12">)</text>
         <text class="key-label" x="0" y="7">(</text>
       </g>
       <g id="key-28" data-side="L" data-kc="KC_DLR" transform="translate(657.9, 262.0) rotate(11.70)">
@@ -824,12 +824,12 @@
       </g>
       <g id="key-30" data-side="R" data-kc="KC_TG_RPRN" transform="translate(1035.0, 276.9) rotate(-11.70)">
         <rect class="keycap key-symbol" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-        <text class="key-sub" x="0" y="-12">TG</text>
+        <text class="key-sub" x="0" y="-12">(</text>
         <text class="key-label" x="0" y="7">)</text>
       </g>
       <g id="key-31" data-side="R" data-kc="KC_TG_RBRC" transform="translate(1115.0, 289.9) rotate(-11.70)">
         <rect class="keycap key-symbol" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-        <text class="key-sub" x="0" y="-12">TG</text>
+        <text class="key-sub" x="0" y="-12">[</text>
         <text class="key-label" x="0" y="7">]</text>
       </g>
       <g id="key-32" data-side="R" data-kc="KC_UNDS" transform="translate(1281.0, 288.9) rotate(-11.70)">
@@ -838,12 +838,12 @@
       </g>
       <g id="key-33" data-side="L" data-kc="KC_TG_LLT" transform="translate(329.8, 303.9) rotate(11.70)">
         <rect class="keycap key-symbol" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-        <text class="key-sub" x="0" y="-12">TG</text>
+        <text class="key-sub" x="0" y="-12">&gt;</text>
         <text class="key-label-sm" x="0" y="7">&lt;</text>
       </g>
       <g id="key-34" data-side="L" data-kc="KC_TG_LCBR" transform="translate(569.8, 319.9) rotate(11.70)">
         <rect class="keycap key-symbol" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-        <text class="key-sub" x="0" y="-12">TG</text>
+        <text class="key-sub" x="0" y="-12">}</text>
         <text class="key-label" x="0" y="7">{</text>
       </g>
       <g id="key-35" data-side="L" data-kc="KC_TILD" transform="translate(642.8, 334.9) rotate(11.70)">
@@ -857,12 +857,12 @@
       </g>
       <g id="key-37" data-side="R" data-kc="KC_TG_RCBR" transform="translate(967.0, 319.9) rotate(-11.70)">
         <rect class="keycap key-symbol" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-        <text class="key-sub" x="0" y="-12">TG</text>
+        <text class="key-sub" x="0" y="-12">{</text>
         <text class="key-label" x="0" y="7">}</text>
       </g>
       <g id="key-38" data-side="R" data-kc="KC_TG_RGT" transform="translate(1207.0, 303.9) rotate(-11.70)">
         <rect class="keycap key-symbol" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-        <text class="key-sub" x="0" y="-12">TG</text>
+        <text class="key-sub" x="0" y="-12">&lt;</text>
         <text class="key-label-sm" x="0" y="7">&gt;</text>
       </g>
       <g id="key-39" data-side="L" data-kc="KC_LSFT" transform="translate(153.0, 344.0) rotate(11.70)">
