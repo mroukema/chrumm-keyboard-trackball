@@ -7,9 +7,9 @@ This fork adds more aggressive key stagger as per my own personal preference, a 
 
 I've included the python changes made to generate the second row of thumb keys but please note that there are plenty of manual editing of 3d objects post generation in order to convert the keys to choc compatible mounts, add the trackball and mouse keys and chnage the MCU mount. 
 
-![Front view of the finished keyboard](images/body_front.jpg)
+![Front view of the finished keyboard](images/v1/body_front.jpg)
 
-![Inside view with installed electronics](images/circuitry.jpg)
+![Inside view with installed electronics](images/v1/circuitry.jpg)
 
 
 Files
@@ -52,5 +52,5 @@ Trackball mount is modified starting from the [Charybdis veichu mod](https://git
 Gallery
 -------
 
-![Rear View](images/body_rear.jpg)
-![Bottom View](images/bottom_cover.jpg)
+![Rear View](images/v1/body_rear.jpg)
+![Bottom View](images/v1/bottom_cover.jpg)
