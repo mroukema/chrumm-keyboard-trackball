@@ -1,6 +1,8 @@
 Chrumm Trackball Bill Of Materials
 ========================
 
+Note: this BOM was just a best effort I put together, may or may not cover everything. This also was the BOM for v1 of keyboard, and details may vary in later versions. 
+
 Mechanical
 ----------
 
