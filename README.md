@@ -36,7 +36,7 @@ Python package that has no dependencies. This fork has heavily modified the STLs
 Layout
 ------
 
-![Default logical layout with two layers](images/layout.svg)
+- [Keymap reference](KEYMAPS.md)
 
 Firmware
 ------
