@@ -1,6 +1,8 @@
 Chrumm Trackball Keyboard
 ===============
 
+> **Note:** Pictured and written about here is the v2 keyboard. Additional info on later revisions can be found under [body/stls](body/stls/README.md)
+
 Chrumm Trackball is a fork of the original [Chrumm open-hardware ergonomic keyboard](https://github.com/sevmeyer/chrumm-keyboard).
 
 This fork adds more aggressive key stagger as per my own personal preference, a second row of choc thumb keys and a trackball + mouse buttons. The encoder has been dropped. The changes made make this version incompatible with the old PCB and is now handwired with per key PCBs + a Elite-pi microcontroller. The microcontroller has been moved to the case edge so that the usb-c port is outwardly accessible removing the need for a usb-c male-female adapter cable. Finally a outwardly accessible run button has been added for convinence
