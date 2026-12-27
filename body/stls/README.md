@@ -16,6 +16,8 @@ v2.1
 Changes from V2
 - Removed the dedicated mouse buttons above the trackball that used micro switches and a flexible section of the 3D printed case
 - Made most of the left most keys 1.5U wide, adjusted the left hand side of case accordingly
+- Dropped the outermost thumb key from either side.
+- Moved thumb clusters slightly further inward
 - Added a new ring adapter with small detents every 45 degrees. (note: detents are a small resolution detail; will need use of 0.2mm nozzle to print with any detail)
 - Added some recesses on the back of the right side body for heat set threaded inserts in order to allow attaching a phone stand accessory 
 - Including the phone stand accessory her as well
