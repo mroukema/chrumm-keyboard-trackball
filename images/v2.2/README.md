@@ -1,0 +1,1 @@
+![Top View](keyboard-top-v2.2.jpg)
