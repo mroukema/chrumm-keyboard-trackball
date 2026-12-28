@@ -33,4 +33,5 @@ v2.2
 Changes from v2.1
 - Add Seventh column to the right hand side of keyboard, most of them 1.5u keys, except the bottom to allow for a natural shaped arrow cluster with adjacent keys as exists on the left hand side
 - Adjusted keyboard body and bottom plate to match larger right hand side size
-- Add adjusted palm rest (note: there may be a slight geometry problem with this one mesh. It is funtional but a bit more of a gap between rest and keyboard for some reason, need to fix later TODO)
+- Add adjusted palm rest (note: there may be a slight geometry problem with this one mesh. It is functional but a bit more of a gap between rest and keyboard for some reason, need to fix later TODO)
+- Added a floor/base plate with cutouts that match with a keyboard cover/adapter plate to go over a laptop keyboard and allow for the monoblock keyboard to semi-securely be attached in place of the built-in keyboard. Laptop cover plate and connector bit stls also included for record keeping/backups sake.   
