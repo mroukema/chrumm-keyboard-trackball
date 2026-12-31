@@ -259,9 +259,10 @@
       <rect class="keycap key-symbol" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
       <text class="key-label" x="0" y="0">|</text>
     </g>
-    <g id="key-46" data-side="R" data-kc="KC_NO" transform="translate(909.1, 407.9) rotate(-11.70)">
-      <rect class="keycap key-none" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-label-muted" x="0" y="0">✕</text>
+    <g id="key-46" data-side="R" data-kc="HUD_KEYS" transform="translate(909.1, 407.9) rotate(-11.70)">
+      <rect class="keycap key-mod" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12">HUD</text>
+      <text class="key-label-sm" x="0" y="7">Keys</text>
     </g>
     <g id="key-47" data-side="R" data-kc="KC_PIPE" transform="translate(982.1, 392.9) rotate(-11.70)">
       <rect class="keycap key-symbol" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
