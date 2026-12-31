@@ -1,0 +1,10 @@
+#!/bin/sh
+# Stops a push if the v2.1 keymap drawings don't match the keymap in qmk_userspace, which has the check.
+# Turn it on once per clone: git config core.hooksPath .githooks
+cd "$(dirname "$0")/.." || exit 0
+userspace=$(git config --type=path chrumm.userspace) || userspace=../qmk_userspace
+if [ ! -f "$userspace/.githooks/pre-push" ]; then
+    echo "Drawings check skipped: no qmk_userspace with the check at $userspace. To use another folder: git config --global chrumm.userspace <folder>" >&2
+    exit 0
+fi
+CHRUMM_DRAWINGS=$PWD exec sh "$userspace/.githooks/pre-push"

@@ -21,6 +21,8 @@ Personal Keymap Reference (always a wip)
 
 Each layer svg and template has an invisible `layer-display` group above the trackball. It marks where the [keymap HUD](https://github.com/mroukema/qmk-keymap-hud) can put the layer names, and its `data-flow` says which way they run. In the same way, an invisible `legend-display` group to the right of the board, outside the drawing, marks where it can put the legend, and its `data-flow` says which way that runs. An invisible `resize-handles` group marks where it puts the handles to resize its window, and sets their colors and the width of their border.
 
+The layer svgs must match the keymap in [qmk_userspace](https://github.com/mroukema/qmk_userspace). To check that before each push, run `git config core.hooksPath .githooks` once in your clone. It needs the [check in qmk_userspace](https://github.com/mroukema/qmk_userspace/blob/mroukema-dev-hud/tools/drawings/readme.md#before-each-push).
+
 v2.1 RSTHD Layer
 ![v2.1](chrumm-trackball-rsthd-layer-v2.1.svg)
 
