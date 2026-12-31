@@ -318,9 +318,9 @@
       <text class="key-sub" x="0" y="-12">LAYER</text>
       <text class="key-label-sm" x="0" y="7">Active</text>
     </g>
-    <g id="key-58" data-side="R" data-kc="TT(SYMBOLS)" transform="translate(885.8, 602.0) rotate(-44.00)">
+    <g id="key-58" data-side="R" data-kc="ITT(SYMBOLS)" transform="translate(885.8, 602.0) rotate(-44.00)">
       <rect class="keycap key-layer" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">TT</text>
+      <text class="key-sub" x="0" y="-12">ITT</text>
       <text class="key-label" x="0" y="7">SYM</text>
     </g>
     <g id="key-59" data-side="R" data-kc="KC_SPC" transform="translate(958.8, 542.0) rotate(-32.00)">

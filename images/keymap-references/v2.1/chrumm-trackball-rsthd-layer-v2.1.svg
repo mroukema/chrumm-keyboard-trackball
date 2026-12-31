@@ -27,7 +27,7 @@
   </defs>
   <g id="header" transform="translate(42, -8)">
     <text class="title-text" x="0" y="0">Chrumm Trackball — [RSTHD] Base Layer</text>
-    <text class="subtitle-text" x="0" y="20">Thumb vowel E layout • TT(NUMPAD) &amp; TT(SYMBOLS) tap-toggle layers</text>
+    <text class="subtitle-text" x="0" y="20">Thumb vowel E layout • ITT(NUMPAD) &amp; ITT(SYMBOLS) tap-toggle layers</text>
   </g>
   <path class="case-outline" d="M 765.42,105.76 Q 768.40,106.10 771.38,105.75 L 1278.59,46.93 Q 1306.40,43.70 1311.98,71.14 L 1410.12,553.66 Q 1415.70,581.10 1389.12,589.92 L 985.29,723.92 Q 973.90,727.70 961.90,727.70 L 574.80,727.70 Q 562.80,727.70 551.42,723.89 L 64.46,561.08 Q 37.90,552.20 43.69,524.80 L 141.51,61.70 Q 147.30,34.30 175.11,37.52 Z" />
   <g id="case-ridges">
@@ -299,14 +299,14 @@
       <rect class="keycap key-alpha" x="-41.0" y="-28.0" width="82.0" height="56.0" rx="6" ry="6" />
       <text class="key-label" x="0" y="0">E</text>
     </g>
-    <g id="key-57" data-side="L" data-kc="TT(NUMPAD)" transform="translate(651.0, 602.0) rotate(44.00)">
+    <g id="key-57" data-side="L" data-kc="ITT(NUMPAD)" transform="translate(651.0, 602.0) rotate(44.00)">
       <rect class="keycap key-layer" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">TT</text>
+      <text class="key-sub" x="0" y="-12">ITT</text>
       <text class="key-label" x="0" y="7">NUM</text>
     </g>
-    <g id="key-58" data-side="R" data-kc="TT(SYMBOLS)" transform="translate(885.8, 602.0) rotate(-44.00)">
+    <g id="key-58" data-side="R" data-kc="ITT(SYMBOLS)" transform="translate(885.8, 602.0) rotate(-44.00)">
       <rect class="keycap key-layer" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">TT</text>
+      <text class="key-sub" x="0" y="-12">ITT</text>
       <text class="key-label" x="0" y="7">SYM</text>
     </g>
     <g id="key-59" data-side="R" data-kc="KC_SPC" transform="translate(958.8, 542.0) rotate(-32.00)">

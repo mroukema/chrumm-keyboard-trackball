@@ -51,7 +51,7 @@
     <rect class="card-bg" x="0" y="-48" width="1458" height="848" rx="18" ry="18" />
     <g transform="translate(36, -12)">
       <text class="layer-title" x="0" y="0">[RSTHD] Base Layer</text>
-      <text class="layer-subtitle" x="310" y="-2">Thumb vowel E • TT(NUMPAD) &amp; TT(SYMBOLS)</text>
+      <text class="layer-subtitle" x="310" y="-2">Thumb vowel E • ITT(NUMPAD) &amp; ITT(SYMBOLS)</text>
     </g>
     <use href="#chrumm-base" />
     <g class="keys">
@@ -303,14 +303,14 @@
         <rect class="keycap key-alpha" x="-41.0" y="-28.0" width="82.0" height="56.0" rx="6" ry="6" />
         <text class="key-label" x="0" y="0">E</text>
       </g>
-      <g id="key-57" data-side="L" data-kc="TT(NUMPAD)" transform="translate(651.0, 602.0) rotate(44.00)">
+      <g id="key-57" data-side="L" data-kc="ITT(NUMPAD)" transform="translate(651.0, 602.0) rotate(44.00)">
         <rect class="keycap key-layer" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-        <text class="key-sub" x="0" y="-12">TT</text>
+        <text class="key-sub" x="0" y="-12">ITT</text>
         <text class="key-label" x="0" y="7">NUM</text>
       </g>
-      <g id="key-58" data-side="R" data-kc="TT(SYMBOLS)" transform="translate(885.8, 602.0) rotate(-44.00)">
+      <g id="key-58" data-side="R" data-kc="ITT(SYMBOLS)" transform="translate(885.8, 602.0) rotate(-44.00)">
         <rect class="keycap key-layer" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-        <text class="key-sub" x="0" y="-12">TT</text>
+        <text class="key-sub" x="0" y="-12">ITT</text>
         <text class="key-label" x="0" y="7">SYM</text>
       </g>
       <g id="key-59" data-side="R" data-kc="KC_SPC" transform="translate(958.8, 542.0) rotate(-32.00)">
@@ -630,9 +630,9 @@
         <text class="key-sub" x="0" y="-12">LAYER</text>
         <text class="key-label-sm" x="0" y="7">Active</text>
       </g>
-      <g id="key-58" data-side="R" data-kc="TT(SYMBOLS)" transform="translate(885.8, 602.0) rotate(-44.00)">
+      <g id="key-58" data-side="R" data-kc="ITT(SYMBOLS)" transform="translate(885.8, 602.0) rotate(-44.00)">
         <rect class="keycap key-layer" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-        <text class="key-sub" x="0" y="-12">TT</text>
+        <text class="key-sub" x="0" y="-12">ITT</text>
         <text class="key-label" x="0" y="7">SYM</text>
       </g>
       <g id="key-59" data-side="R" data-kc="KC_SPC" transform="translate(958.8, 542.0) rotate(-32.00)">
@@ -944,9 +944,9 @@
         <text class="key-sub" x="0" y="-12">+</text>
         <text class="key-label" x="0" y="7">=</text>
       </g>
-      <g id="key-57" data-side="L" data-kc="TT(SYSTEM)" transform="translate(651.0, 602.0) rotate(44.00)">
+      <g id="key-57" data-side="L" data-kc="ITT(SYSTEM)" transform="translate(651.0, 602.0) rotate(44.00)">
         <rect class="keycap key-layer" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-        <text class="key-sub" x="0" y="-12">TT</text>
+        <text class="key-sub" x="0" y="-12">ITT</text>
         <text class="key-label" x="0" y="7">SYS</text>
       </g>
       <g id="key-58" data-side="R" data-kc="LAYER_ENTRY" transform="translate(885.8, 602.0) rotate(-44.00)">
@@ -1556,14 +1556,14 @@
         <rect class="keycap key-alpha" x="-41.0" y="-28.0" width="82.0" height="56.0" rx="6" ry="6" />
         <text class="key-label-sm" x="0" y="0">Space</text>
       </g>
-      <g id="key-57" data-side="L" data-kc="TT(NUMPAD)" transform="translate(651.0, 602.0) rotate(44.00)">
+      <g id="key-57" data-side="L" data-kc="ITT(NUMPAD)" transform="translate(651.0, 602.0) rotate(44.00)">
         <rect class="keycap key-layer" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-        <text class="key-sub" x="0" y="-12">TT</text>
+        <text class="key-sub" x="0" y="-12">ITT</text>
         <text class="key-label" x="0" y="7">NUM</text>
       </g>
-      <g id="key-58" data-side="R" data-kc="TT(SYMBOLS)" transform="translate(885.8, 602.0) rotate(-44.00)">
+      <g id="key-58" data-side="R" data-kc="ITT(SYMBOLS)" transform="translate(885.8, 602.0) rotate(-44.00)">
         <rect class="keycap key-layer" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-        <text class="key-sub" x="0" y="-12">TT</text>
+        <text class="key-sub" x="0" y="-12">ITT</text>
         <text class="key-label" x="0" y="7">SYM</text>
       </g>
       <g id="key-59" data-side="R" data-kc="KC_SPC" transform="translate(958.8, 542.0) rotate(-32.00)">
@@ -1601,9 +1601,9 @@
         <rect class="keycap key-mod" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
         <text class="key-label-sm" x="0" y="0">Enter</text>
       </g>
-      <g id="key-67" data-side="R" data-kc="TT(RSTHD)" transform="translate(1088.8, 581.0) rotate(-12.00)">
+      <g id="key-67" data-side="R" data-kc="ITT(RSTHD)" transform="translate(1088.8, 581.0) rotate(-12.00)">
         <rect class="keycap key-layer" x="-37.0" y="-28.0" width="74.0" height="56.0" rx="6" ry="6" />
-        <text class="key-sub" x="0" y="-12">TT</text>
+        <text class="key-sub" x="0" y="-12">ITT</text>
         <text class="key-label-sm" x="0" y="7">RSTHD</text>
       </g>
     </g>
