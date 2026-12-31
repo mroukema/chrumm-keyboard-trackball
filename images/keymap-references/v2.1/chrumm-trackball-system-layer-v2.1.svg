@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -36 1458 836" width="1458" height="836" data-layer-direction="bottom-up" data-legend-direction="top-down">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -36 1458 836" width="1458" height="836">
   <defs>
     <style>
       .title-text { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #202124; }
@@ -38,10 +38,10 @@
     <circle class="trackball-ring" cx="768.4" cy="528.8" r="105.0" />
     <circle class="trackball-ball" cx="768.4" cy="528.8" r="82.0" />
   </g>
-  <g id="layer-display">
+  <g id="layer-display" data-flow="bottom-up">
     <rect x="712" y="122" width="112.8" height="290" fill="none" />
   </g>
-  <g id="legend-display">
+  <g id="legend-display" data-flow="top-down">
     <rect x="1404" y="70" width="300" height="350" fill="none" />
   </g>
   <g id="resize-handles" display="none" fill="light-dark(#1967d2, #8ab4f8)" stroke="light-dark(#fff, #18191b)" stroke-width="2">
