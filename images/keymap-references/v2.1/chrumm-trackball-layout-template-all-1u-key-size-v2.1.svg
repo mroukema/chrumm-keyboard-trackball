@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1398 784" width="1398" height="784" data-layer-direction="bottom-up" data-legend-direction="top-down">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1398 784" width="1398" height="784">
   <defs>
     <style>
       .case-outline { fill: #f4f5f7; stroke: #9aa0a6; stroke-width: 3; stroke-linejoin: round; }
@@ -27,12 +27,12 @@
   </g>
 
   <!-- Optional area for the layer names in the keymap HUD. It is not drawn. -->
-  <g id="layer-display">
+  <g id="layer-display" data-flow="bottom-up">
     <rect x="682" y="129.3" width="112.8" height="290" fill="none" />
   </g>
 
   <!-- Optional area for the legend in the keymap HUD. It is not drawn, and needs a group named legend. -->
-  <g id="legend-display">
+  <g id="legend-display" data-flow="top-down">
     <rect x="1349" y="70" width="300" height="350" fill="none" />
   </g>
 

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536.8 835" width="1536.8" height="835" data-layer-direction="bottom-up" data-legend-direction="top-down">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536.8 835" width="1536.8" height="835">
   <style>
     .title-text { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #202124; }
     .subtitle-text { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 500; fill: #5f6368; }
@@ -28,10 +28,10 @@
   <text class="title-text" x="42" y="32">Layer 5: MOUSE</text>
   <text class="subtitle-text" x="1494.8" y="32" text-anchor="end">Ambidextrous Trackball Mouse Buttons &amp; Drag Scroll</text>
 
-  <g id="layer-display">
+  <g id="layer-display" data-flow="bottom-up">
     <rect x="712" y="157.2" width="112.8" height="290" fill="none" />
   </g>
-  <g id="legend-display">
+  <g id="legend-display" data-flow="top-down">
     <rect x="1493" y="80" width="300" height="350" fill="none" />
   </g>
   <g id="resize-handles" display="none" fill="light-dark(#1967d2, #8ab4f8)" stroke="light-dark(#fff, #18191b)" stroke-width="2">
