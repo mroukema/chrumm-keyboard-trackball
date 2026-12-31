@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -36 1458 836" width="1458" height="836" data-layer-direction="bottom-up">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -36 1458 836" width="1458" height="836" data-layer-direction="bottom-up" data-legend-direction="top-down">
   <defs>
     <style>
       .title-text { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #202124; }
@@ -40,6 +40,9 @@
   </g>
   <g id="layer-display">
     <rect x="712" y="122" width="112.8" height="290" fill="none" />
+  </g>
+  <g id="legend-display">
+    <rect x="1404" y="70" width="300" height="350" fill="none" />
   </g>
   <g id="resize-handles" display="none" fill="light-dark(#1967d2, #8ab4f8)" stroke="light-dark(#fff, #18191b)" stroke-width="2">
     <circle data-corner="top-left" cx="164.8" cy="58.9" r="16" />

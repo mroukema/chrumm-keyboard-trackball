@@ -19,7 +19,7 @@ This numbered reference sheet shows the order each key would appear in QMKs LAYO
 Personal Keymap Reference (always a wip)
 -------------------
 
-Each layer svg and template has an invisible `layer-display` group above the trackball. It marks where the [keymap HUD](https://github.com/mroukema/qmk-keymap-hud) can put the layer names, and `data-layer-direction` on the `svg` says which way they run. An invisible `resize-handles` group marks where it puts the handles to resize its window, and sets their colors and the width of their border.
+Each layer svg and template has an invisible `layer-display` group above the trackball. It marks where the [keymap HUD](https://github.com/mroukema/qmk-keymap-hud) can put the layer names, and `data-layer-direction` on the `svg` says which way they run. In the same way, an invisible `legend-display` group to the right of the board, outside the drawing, marks where it can put the legend, and `data-legend-direction` says which way that runs. An invisible `resize-handles` group marks where it puts the handles to resize its window, and sets their colors and the width of their border.
 
 v2.1 RSTHD Layer
 ![v2.1](chrumm-trackball-rsthd-layer-v2.1.svg)
