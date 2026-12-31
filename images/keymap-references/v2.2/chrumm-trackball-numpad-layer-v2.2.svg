@@ -29,6 +29,10 @@
   <text class="title-text" x="42" y="32">Layer 1: NUMPAD</text>
   <text class="subtitle-text" x="1494.8" y="32" text-anchor="end">Left Numpad • Right Navigation &amp; Macros</text>
 
+  <g id="layer-display">
+    <rect x="712" y="157.2" width="112.8" height="290" fill="none" />
+  </g>
+
   <g transform="translate(0, 26)">
     <!-- Monoblock Case Silhouette -->
     <g id="case">

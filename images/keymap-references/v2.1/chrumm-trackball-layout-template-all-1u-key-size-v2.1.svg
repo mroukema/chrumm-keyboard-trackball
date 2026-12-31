@@ -26,6 +26,11 @@
     <circle class="trackball-ball" cx="738.4" cy="531.8" r="79.9" />
   </g>
 
+  <!-- Optional area for the layer names in the keymap HUD. It is not drawn. -->
+  <g id="layer-display">
+    <rect x="682" y="129.3" width="112.8" height="290" fill="none" />
+  </g>
+
   <!-- Keys (Edit the <text> elements inside each group to add your custom key labels) -->
   <g id="keys">
     <g id="key-00" data-side="L" transform="translate(177.2, 130.4) rotate(12.09)">
