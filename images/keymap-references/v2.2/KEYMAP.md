@@ -18,7 +18,7 @@ This numbered reference sheet shows the order each key would appear in QMKs LAYO
 Personal Keymap Reference (always a wip)
 -------------------
 
-Each layer svg has an invisible `layer-display` group above the trackball. It marks where the [keymap HUD](https://github.com/mroukema/qmk-keymap-hud) can put the layer names.
+Each layer svg and template has an invisible `layer-display` group above the trackball. It marks where the [keymap HUD](https://github.com/mroukema/qmk-keymap-hud) can put the layer names.
 
 v2.2 RSTHD Layer
 ![v2.2](chrumm-trackball-rsthd-layer-v2.2.svg)

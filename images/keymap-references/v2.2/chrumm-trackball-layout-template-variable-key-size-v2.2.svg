@@ -64,6 +64,11 @@
     <circle class="trackball-sphere" cx="768.4" cy="535.0" r="82" />
   </g>
 
+  <!-- Optional area for the layer names in the keymap HUD. It is not drawn. -->
+  <g id="layer-display">
+    <rect x="712" y="131.2" width="112.8" height="290" fill="none" />
+  </g>
+
   <!-- 74 Editable Key Positions (37 Left + 37 Mirrored Right) -->
   <g id="keys">
     <g id="key-00" data-side="L" transform="translate(198.3, 125.2) rotate(11.70)">
