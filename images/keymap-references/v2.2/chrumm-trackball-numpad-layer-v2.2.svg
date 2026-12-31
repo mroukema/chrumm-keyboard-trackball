@@ -32,6 +32,12 @@
   <g id="layer-display">
     <rect x="712" y="157.2" width="112.8" height="290" fill="none" />
   </g>
+  <g id="resize-handles" fill="none">
+    <circle data-corner="top-left" cx="151.8" cy="78.7" r="16" />
+    <circle data-corner="top-right" cx="1385" cy="78.7" r="16" />
+    <circle data-corner="bottom-left" cx="66.8" cy="554.5" r="16" />
+    <circle data-corner="bottom-right" cx="1470" cy="554.5" r="16" />
+  </g>
 
   <g transform="translate(0, 26)">
     <!-- Monoblock Case Silhouette -->

@@ -31,6 +31,14 @@
     <rect x="682" y="129.3" width="112.8" height="290" fill="none" />
   </g>
 
+  <!-- Optional spots for the resize handles of the keymap HUD. They are not drawn. -->
+  <g id="resize-handles" fill="none">
+    <circle data-corner="top-left" cx="159.8" cy="56.8" r="16" />
+    <circle data-corner="top-right" cx="1230.8" cy="67.7" r="16" />
+    <circle data-corner="bottom-left" cx="59" cy="539.4" r="16" />
+    <circle data-corner="bottom-right" cx="1335.6" cy="567.8" r="16" />
+  </g>
+
   <!-- Keys (Edit the <text> elements inside each group to add your custom key labels) -->
   <g id="keys">
     <g id="key-00" data-side="L" transform="translate(177.2, 130.4) rotate(12.09)">

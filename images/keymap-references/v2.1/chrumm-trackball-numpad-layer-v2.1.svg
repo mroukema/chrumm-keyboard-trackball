@@ -41,6 +41,12 @@
   <g id="layer-display">
     <rect x="712" y="122" width="112.8" height="290" fill="none" />
   </g>
+  <g id="resize-handles" fill="none">
+    <circle data-corner="top-left" cx="164.8" cy="58.9" r="16" />
+    <circle data-corner="top-right" cx="1289.1" cy="68.6" r="16" />
+    <circle data-corner="bottom-left" cx="64.5" cy="537.8" r="16" />
+    <circle data-corner="bottom-right" cx="1388.8" cy="567" r="16" />
+  </g>
   <g id="keys">
     <g id="key-00" data-side="L" data-kc="KC_GRAVE" transform="translate(198.3, 125.2) rotate(11.70)">
       <rect class="keycap key-symbol" x="-42.0" y="-28.0" width="84.0" height="56.0" rx="6" ry="6" />
