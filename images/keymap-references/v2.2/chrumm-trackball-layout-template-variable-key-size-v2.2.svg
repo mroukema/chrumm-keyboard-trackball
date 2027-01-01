@@ -68,7 +68,7 @@
   <g id="layer-display" data-flow="bottom-up">
     <rect x="712" y="131.2" width="112.8" height="290" fill="none" />
   </g>
-  <g id="lock-display" data-flow="left-right">
+  <g id="lock-display" data-flow="left-right" data-align="center">
     <rect x="668.4" y="666" width="200" height="48" fill="none" />
   </g>
 
