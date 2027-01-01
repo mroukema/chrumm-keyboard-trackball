@@ -18,25 +18,27 @@ This numbered reference sheet shows the order each key would appear in QMKs LAYO
 Personal Keymap Reference (always a wip)
 -------------------
 
+The layer svgs are in [qmk-keymap-hud-hub](https://github.com/mroukema/qmk-keymap-hud-hub/tree/main/keyboards/chrumm-trackball/chrumm-v2.2), where the [keymap HUD](https://github.com/mroukema/qmk-keymap-hud) gets them. Change them there. The templates and the all layers grid are here, so change a key in the grid too.
+
 Each layer svg and template has an invisible `layer-display` group above the trackball. It marks where the [keymap HUD](https://github.com/mroukema/qmk-keymap-hud) can put the layer names, and its `data-flow` says which way they run. In the same way, an invisible `lock-display` group below the trackball marks where it can show Caps Lock and the other locks, and an invisible `legend-display` group to the right of the board, outside the drawing, marks where it can put the legend, and its `data-flow` says which way that runs. All three can have a `data-align` of `start`, `center` or `end`, which says where the contents go when they don't fill the area. The locks are centered. An invisible `resize-handles` group marks where it puts the handles to resize its window, and sets their colors and the width of their border.
 
 v2.2 RSTHD Layer
-![v2.2](chrumm-trackball-rsthd-layer-v2.2.svg)
+![v2.2](https://raw.githubusercontent.com/mroukema/qmk-keymap-hud-hub/main/keyboards/chrumm-trackball/chrumm-v2.2/rsthd.svg)
 
 v2.2 NUMPAD Layer
-![v2.2](chrumm-trackball-numpad-layer-v2.2.svg)
+![v2.2](https://raw.githubusercontent.com/mroukema/qmk-keymap-hud-hub/main/keyboards/chrumm-trackball/chrumm-v2.2/numpad.svg)
 
 v2.2 SYMBOLS Layer
-![v2.2](chrumm-trackball-symbols-layer-v2.2.svg)
+![v2.2](https://raw.githubusercontent.com/mroukema/qmk-keymap-hud-hub/main/keyboards/chrumm-trackball/chrumm-v2.2/symbols.svg)
 
 v2.2 SYSTEM Layer
-![v2.2](chrumm-trackball-system-layer-v2.2.svg)
+![v2.2](https://raw.githubusercontent.com/mroukema/qmk-keymap-hud-hub/main/keyboards/chrumm-trackball/chrumm-v2.2/system.svg)
 
 v2.2 GAMING Layer
-![v2.2](chrumm-trackball-gaming-layer-v2.2.svg)
+![v2.2](https://raw.githubusercontent.com/mroukema/qmk-keymap-hud-hub/main/keyboards/chrumm-trackball/chrumm-v2.2/gaming.svg)
 
 v2. MOUSE Layer
-![v2.2](chrumm-trackball-mouse-layer-v2.2.svg)
+![v2.2](https://raw.githubusercontent.com/mroukema/qmk-keymap-hud-hub/main/keyboards/chrumm-trackball/chrumm-v2.2/mouse.svg)
 
 v2.2 All Layers
 ![v2.2](chrumm-trackball-all-layers-grid-v2.2.svg)
