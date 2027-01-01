@@ -149,7 +149,7 @@
     <g id="key-19" data-side="L" data-kc="KC_KP_DOT_COMMA" transform="translate(657.9, 262.0) rotate(11.70)">
       <rect class="keycap key-symbol" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
       <text class="key-sub" x="0" y="-12">KP</text>
-      <text class="key-label-sm" x="0" y="7">. / ,</text>
+      <text class="key-label" x="0" y="7">. ,</text>
     </g>
     <g id="key-20" data-side="R" data-kc="KC_PERC" transform="translate(878.9, 262.0) rotate(-11.70)">
       <rect class="keycap key-symbol" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
@@ -157,7 +157,7 @@
     </g>
     <g id="key-21" data-side="R" data-kc="KC_TG_LPRN" transform="translate(951.9, 247.0) rotate(-11.70)">
       <rect class="keycap key-symbol" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">TG</text>
+      <text class="key-sub" x="0" y="-12">)</text>
       <text class="key-label" x="0" y="7">(</text>
     </g>
     <g id="key-22" data-side="R" data-kc="TD(TD_ARW_UP)" transform="translate(1019.9, 204.0) rotate(-11.70)">
@@ -166,7 +166,7 @@
     </g>
     <g id="key-23" data-side="R" data-kc="KC_TG_RPRN" transform="translate(1099.9, 217.0) rotate(-11.70)">
       <rect class="keycap key-symbol" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">TG</text>
+      <text class="key-sub" x="0" y="-12">(</text>
       <text class="key-label" x="0" y="7">)</text>
     </g>
     <g id="key-24" data-side="R" data-kc="KC_QUOT" transform="translate(1191.9, 231.0) rotate(-11.70)">
