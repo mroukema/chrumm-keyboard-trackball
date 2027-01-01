@@ -1,5 +1,5 @@
 #!/bin/sh
-# Stops a push if the v2.1 keymap drawings don't match the keymap in qmk_userspace, which has the check.
+# Stops a push if the keymap drawings don't match the keymap in qmk_userspace, which has the check.
 # Turn it on once per clone: git config core.hooksPath .githooks
 cd "$(dirname "$0")/.." || exit 0
 userspace=$(git config --type=path chrumm.userspace) || userspace=../qmk_userspace
