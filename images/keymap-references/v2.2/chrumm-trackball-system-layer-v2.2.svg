@@ -26,7 +26,7 @@
 
   <!-- Header -->
   <text class="title-text" x="42" y="32">Layer 3: SYSTEM</text>
-  <text class="subtitle-text" x="1494.8" y="32" text-anchor="end">Function Keys (F1–F12), Media &amp; Layer Controls</text>
+  <text class="subtitle-text" x="1494.8" y="32" text-anchor="end">Function Keys (F1–F12), Media, HUD &amp; Layer Controls</text>
 
   <g id="layer-display" data-flow="bottom-up">
     <rect x="712" y="157.2" width="112.8" height="290" fill="none" />
@@ -129,25 +129,22 @@
       <rect class="keycap key-mod" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
       <text class="key-label" x="0" y="0">Tab</text>
     </g>
-    <g id="key-16" data-side="L" data-kc="KC_KP_SLASH" transform="translate(344.9, 231.0) rotate(11.70)">
-      <rect class="keycap key-symbol" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12" data-label="small">KP</text>
-      <text class="key-label" x="0" y="7">/</text>
+    <g id="key-16" data-side="L" data-kc="TD(HUD_KEYS)" transform="translate(344.9, 231.0) rotate(11.70)">
+      <rect class="keycap key-mod" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="small">HUD</text>
+      <text class="key-label-sm" x="0" y="7">Keys</text>
     </g>
-    <g id="key-17" data-side="L" data-kc="KC_KP_7" transform="translate(436.9, 217.0) rotate(11.70)">
-      <rect class="keycap key-num" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12" data-label="small">KP</text>
-      <text class="key-label" x="0" y="7">7</text>
+    <g id="key-17" data-side="L" data-kc="KC_TRNS" transform="translate(436.9, 217.0) rotate(11.70)">
+      <rect class="keycap key-trns" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label-muted" x="0" y="0">▽</text>
     </g>
-    <g id="key-18" data-side="L" data-kc="KC_KP_8" transform="translate(516.9, 204.0) rotate(11.70)">
-      <rect class="keycap key-num" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12" data-label="small">KP</text>
-      <text class="key-label" x="0" y="7">8</text>
+    <g id="key-18" data-side="L" data-kc="KC_TRNS" transform="translate(516.9, 204.0) rotate(11.70)">
+      <rect class="keycap key-trns" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label-muted" x="0" y="0">▽</text>
     </g>
-    <g id="key-19" data-side="L" data-kc="KC_KP_9" transform="translate(584.9, 247.0) rotate(11.70)">
-      <rect class="keycap key-num" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12" data-label="small">KP</text>
-      <text class="key-label" x="0" y="7">9</text>
+    <g id="key-19" data-side="L" data-kc="KC_TRNS" transform="translate(584.9, 247.0) rotate(11.70)">
+      <rect class="keycap key-trns" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label-muted" x="0" y="0">▽</text>
     </g>
     <g id="key-20" data-side="L" data-kc="KC_AUDIO_VOL_UP" transform="translate(657.9, 262.0) rotate(11.70)">
       <rect class="keycap key-mod" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
@@ -193,25 +190,22 @@
       <rect class="keycap key-mod" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
       <text class="key-label" x="0" y="0">Esc</text>
     </g>
-    <g id="key-30" data-side="L" data-kc="KC_KP_0" transform="translate(329.8, 303.9) rotate(11.70)">
-      <rect class="keycap key-num" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12" data-label="small">KP</text>
-      <text class="key-label" x="0" y="7">0</text>
+    <g id="key-30" data-side="L" data-kc="TD(HUD_ON_OFF)" transform="translate(329.8, 303.9) rotate(11.70)">
+      <rect class="keycap key-mod" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="small">HUD</text>
+      <text class="key-label-sm" x="0" y="7">On/Off</text>
     </g>
-    <g id="key-31" data-side="L" data-kc="KC_KP_4" transform="translate(421.8, 289.9) rotate(11.70)">
-      <rect class="keycap key-num" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12" data-label="small">KP</text>
-      <text class="key-label" x="0" y="7">4</text>
+    <g id="key-31" data-side="L" data-kc="KC_TRNS" transform="translate(421.8, 289.9) rotate(11.70)">
+      <rect class="keycap key-trns" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label-muted" x="0" y="0">▽</text>
     </g>
-    <g id="key-32" data-side="L" data-kc="KC_KP_5" transform="translate(501.8, 276.9) rotate(11.70)">
-      <rect class="keycap key-num" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12" data-label="small">KP</text>
-      <text class="key-label" x="0" y="7">5</text>
+    <g id="key-32" data-side="L" data-kc="KC_TRNS" transform="translate(501.8, 276.9) rotate(11.70)">
+      <rect class="keycap key-trns" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label-muted" x="0" y="0">▽</text>
     </g>
-    <g id="key-33" data-side="L" data-kc="KC_KP_6" transform="translate(569.8, 319.9) rotate(11.70)">
-      <rect class="keycap key-num" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12" data-label="small">KP</text>
-      <text class="key-label" x="0" y="7">6</text>
+    <g id="key-33" data-side="L" data-kc="KC_TRNS" transform="translate(569.8, 319.9) rotate(11.70)">
+      <rect class="keycap key-trns" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label-muted" x="0" y="0">▽</text>
     </g>
     <g id="key-34" data-side="L" data-kc="KC_AUDIO_VOL_DOWN" transform="translate(642.8, 334.9) rotate(11.70)">
       <rect class="keycap key-mod" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
@@ -255,25 +249,22 @@
       <rect class="keycap key-nav" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
       <text class="key-label" x="0" y="0">↑</text>
     </g>
-    <g id="key-44" data-side="L" data-kc="KC_KP_ASTERISK" transform="translate(314.7, 376.9) rotate(11.70)">
-      <rect class="keycap key-symbol" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12" data-label="small">KP</text>
-      <text class="key-label" x="0" y="7">*</text>
+    <g id="key-44" data-side="L" data-kc="TD(NUM_LOCK)" transform="translate(314.7, 376.9) rotate(11.70)">
+      <rect class="keycap key-mod" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
+      <text class="key-sub" x="0" y="-12" data-label="small">Num</text>
+      <text class="key-label-sm" x="0" y="7">Lock</text>
     </g>
-    <g id="key-45" data-side="L" data-kc="KC_KP_1" transform="translate(406.7, 362.9) rotate(11.70)">
-      <rect class="keycap key-num" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12" data-label="small">KP</text>
-      <text class="key-label" x="0" y="7">1</text>
+    <g id="key-45" data-side="L" data-kc="KC_TRNS" transform="translate(406.7, 362.9) rotate(11.70)">
+      <rect class="keycap key-trns" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label-muted" x="0" y="0">▽</text>
     </g>
-    <g id="key-46" data-side="L" data-kc="KC_KP_2" transform="translate(486.7, 349.9) rotate(11.70)">
-      <rect class="keycap key-num" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12" data-label="small">KP</text>
-      <text class="key-label" x="0" y="7">2</text>
+    <g id="key-46" data-side="L" data-kc="KC_TRNS" transform="translate(486.7, 349.9) rotate(11.70)">
+      <rect class="keycap key-trns" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label-muted" x="0" y="0">▽</text>
     </g>
-    <g id="key-47" data-side="L" data-kc="KC_KP_3" transform="translate(554.7, 392.9) rotate(11.70)">
-      <rect class="keycap key-num" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12" data-label="small">KP</text>
-      <text class="key-label" x="0" y="7">3</text>
+    <g id="key-47" data-side="L" data-kc="KC_TRNS" transform="translate(554.7, 392.9) rotate(11.70)">
+      <rect class="keycap key-trns" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
+      <text class="key-label-muted" x="0" y="0">▽</text>
     </g>
     <g id="key-48" data-side="L" data-kc="KC_AUDIO_MUTE" transform="translate(627.7, 407.9) rotate(11.70)">
       <rect class="keycap key-mod" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />

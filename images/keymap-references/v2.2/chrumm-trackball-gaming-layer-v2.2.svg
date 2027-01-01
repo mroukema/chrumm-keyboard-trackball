@@ -325,14 +325,14 @@
       <rect class="keycap key-alpha" x="-41.0" y="-28.0" width="82.0" height="56.0" rx="6" ry="6" />
       <text class="key-label-sm" x="0" y="0">Space</text>
     </g>
-    <g id="key-61" data-side="L" data-kc="TT(NUMPAD)" transform="translate(651.0, 602.0) rotate(44.00)">
+    <g id="key-61" data-side="L" data-kc="ITT(NUMPAD)" transform="translate(651.0, 602.0) rotate(44.00)">
       <rect class="keycap key-layer" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12" data-label="small">TT</text>
+      <text class="key-sub" x="0" y="-12" data-label="small">ITT</text>
       <text class="key-label" x="0" y="7">NUM</text>
     </g>
-    <g id="key-62" data-side="R" data-kc="TT(SYMBOLS)" transform="translate(885.8, 602.0) rotate(-44.00)">
+    <g id="key-62" data-side="R" data-kc="ITT(SYMBOLS)" transform="translate(885.8, 602.0) rotate(-44.00)">
       <rect class="keycap key-layer" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12" data-label="small">TT</text>
+      <text class="key-sub" x="0" y="-12" data-label="small">ITT</text>
       <text class="key-label" x="0" y="7">SYM</text>
     </g>
     <g id="key-63" data-side="R" data-kc="KC_SPC" transform="translate(958.8, 542.0) rotate(-32.00)">
@@ -377,9 +377,9 @@
       <rect class="keycap key-mod" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
       <text class="key-label-sm" x="0" y="0">Enter</text>
     </g>
-    <g id="key-73" data-side="R" data-kc="TT(RSTHD)" transform="translate(1088.8, 581.0) rotate(-12.00)">
+    <g id="key-73" data-side="R" data-kc="ITT(RSTHD)" transform="translate(1088.8, 581.0) rotate(-12.00)">
       <rect class="keycap key-layer" x="-37.0" y="-28.0" width="74.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12" data-label="small">TT</text>
+      <text class="key-sub" x="0" y="-12" data-label="small">ITT</text>
       <text class="key-label" x="0" y="7">Base</text>
     </g>
     </g>
