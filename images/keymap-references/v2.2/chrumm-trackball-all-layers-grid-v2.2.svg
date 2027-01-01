@@ -485,8 +485,8 @@
       </g>
       <g id="layer-numpad-key-20" data-side="L" data-kc="KC_KP_DOT_COMMA" transform="translate(657.9, 262.0) rotate(11.70)">
         <rect class="keycap key-symbol" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-        <text class="key-sub" x="0" y="-12">,</text>
-        <text class="key-label" x="0" y="7">KP .</text>
+        <text class="key-sub" x="0" y="-12">KP</text>
+        <text class="key-label" x="0" y="7">. ,</text>
       </g>
       <g id="layer-numpad-key-21" data-side="R" data-kc="KC_PERC" transform="translate(878.9, 262.0) rotate(-11.70)">
         <rect class="keycap key-symbol" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
