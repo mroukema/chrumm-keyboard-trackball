@@ -70,57 +70,57 @@
     </g>
     <g id="key-01" data-side="L" data-kc="KC_GRAVE" transform="translate(286.0, 143.0) rotate(11.70)">
       <rect class="keycap key-symbol" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">~</text>
+      <text class="key-sub" x="0" y="-12" data-label="shifted">~</text>
       <text class="key-label" x="0" y="7">`</text>
     </g>
     <g id="key-02" data-side="L" data-kc="KC_0" transform="translate(360.0, 158.0) rotate(11.70)">
       <rect class="keycap key-num" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">)</text>
+      <text class="key-sub" x="0" y="-12" data-label="shifted">)</text>
       <text class="key-label" x="0" y="7">0</text>
     </g>
     <g id="key-03" data-side="L" data-kc="KC_1" transform="translate(452.0, 144.0) rotate(11.70)">
       <rect class="keycap key-num" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">!</text>
+      <text class="key-sub" x="0" y="-12" data-label="shifted">!</text>
       <text class="key-label" x="0" y="7">1</text>
     </g>
     <g id="key-04" data-side="L" data-kc="KC_2" transform="translate(532.0, 131.0) rotate(11.70)">
       <rect class="keycap key-num" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">@</text>
+      <text class="key-sub" x="0" y="-12" data-label="shifted">@</text>
       <text class="key-label" x="0" y="7">2</text>
     </g>
     <g id="key-05" data-side="L" data-kc="KC_3" transform="translate(600.0, 174.0) rotate(11.70)">
       <rect class="keycap key-num" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">#</text>
+      <text class="key-sub" x="0" y="-12" data-label="shifted">#</text>
       <text class="key-label" x="0" y="7">3</text>
     </g>
     <g id="key-06" data-side="L" data-kc="KC_4" transform="translate(673.0, 189.0) rotate(11.70)">
       <rect class="keycap key-num" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">$</text>
+      <text class="key-sub" x="0" y="-12" data-label="shifted">$</text>
       <text class="key-label" x="0" y="7">4</text>
     </g>
     <g id="key-07" data-side="R" data-kc="KC_5" transform="translate(863.8, 189.0) rotate(-11.70)">
       <rect class="keycap key-num" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">%</text>
+      <text class="key-sub" x="0" y="-12" data-label="shifted">%</text>
       <text class="key-label" x="0" y="7">5</text>
     </g>
     <g id="key-08" data-side="R" data-kc="KC_6" transform="translate(936.8, 174.0) rotate(-11.70)">
       <rect class="keycap key-num" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">^</text>
+      <text class="key-sub" x="0" y="-12" data-label="shifted">^</text>
       <text class="key-label" x="0" y="7">6</text>
     </g>
     <g id="key-09" data-side="R" data-kc="KC_7" transform="translate(1004.8, 131.0) rotate(-11.70)">
       <rect class="keycap key-num" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">&amp;</text>
+      <text class="key-sub" x="0" y="-12" data-label="shifted">&amp;</text>
       <text class="key-label" x="0" y="7">7</text>
     </g>
     <g id="key-10" data-side="R" data-kc="KC_8" transform="translate(1084.8, 144.0) rotate(-11.70)">
       <rect class="keycap key-num" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">*</text>
+      <text class="key-sub" x="0" y="-12" data-label="shifted">*</text>
       <text class="key-label" x="0" y="7">8</text>
     </g>
     <g id="key-11" data-side="R" data-kc="KC_9" transform="translate(1176.8, 158.0) rotate(-11.70)">
       <rect class="keycap key-num" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">(</text>
+      <text class="key-sub" x="0" y="-12" data-label="shifted">(</text>
       <text class="key-label" x="0" y="7">9</text>
     </g>
     <g id="key-12" data-side="R" data-kc="KC_RGUI" transform="translate(1250.8, 143.0) rotate(-11.70)">
@@ -129,7 +129,7 @@
     </g>
     <g id="key-13" data-side="R" data-kc="TD(RETURN_RSTHD)" transform="translate(1338.5, 125.2) rotate(-11.70)">
       <rect class="keycap key-layer" x="-42.0" y="-28.0" width="84.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">TD</text>
+      <text class="key-sub" x="0" y="-12" data-label="small">TD</text>
       <text class="key-label-sm" x="0" y="7">Base</text>
     </g>
     <g id="key-14" data-side="L" data-kc="KC_LALT" transform="translate(183.2, 198.1) rotate(11.70)">
@@ -218,27 +218,27 @@
     </g>
     <g id="key-35" data-side="R" data-kc="DRAG_SCROLL" transform="translate(894.0, 334.9) rotate(-11.70)">
       <rect class="keycap key-mouse" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">Drag</text>
+      <text class="key-sub" x="0" y="-12" data-label="small">Drag</text>
       <text class="key-label-sm" x="0" y="7">Scroll</text>
     </g>
     <g id="key-36" data-side="R" data-kc="MS_BTN2" transform="translate(967.0, 319.9) rotate(-11.70)">
       <rect class="keycap key-mouse" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">Mouse</text>
+      <text class="key-sub" x="0" y="-12" data-label="small">Mouse</text>
       <text class="key-label-sm" x="0" y="7">Btn 2</text>
     </g>
     <g id="key-37" data-side="R" data-kc="MS_BTN1" transform="translate(1035.0, 276.9) rotate(-11.70)">
       <rect class="keycap key-mouse" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">Mouse</text>
+      <text class="key-sub" x="0" y="-12" data-label="small">Mouse</text>
       <text class="key-label-sm" x="0" y="7">Btn 1</text>
     </g>
     <g id="key-38" data-side="R" data-kc="MS_BTN3" transform="translate(1115.0, 289.9) rotate(-11.70)">
       <rect class="keycap key-mouse" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">Mouse</text>
+      <text class="key-sub" x="0" y="-12" data-label="small">Mouse</text>
       <text class="key-label-sm" x="0" y="7">Btn 3</text>
     </g>
     <g id="key-39" data-side="R" data-kc="DRAG_SCROLL" transform="translate(1207.0, 303.9) rotate(-11.70)">
       <rect class="keycap key-mouse" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">Drag</text>
+      <text class="key-sub" x="0" y="-12" data-label="small">Drag</text>
       <text class="key-label-sm" x="0" y="7">Scroll</text>
     </g>
     <g id="key-40" data-side="R" data-kc="KC_RCTL" transform="translate(1281.0, 288.9) rotate(-11.70)">
@@ -327,12 +327,12 @@
     </g>
     <g id="key-61" data-side="L" data-kc="TT(NUMPAD)" transform="translate(651.0, 602.0) rotate(44.00)">
       <rect class="keycap key-layer" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">TT</text>
+      <text class="key-sub" x="0" y="-12" data-label="small">TT</text>
       <text class="key-label" x="0" y="7">NUM</text>
     </g>
     <g id="key-62" data-side="R" data-kc="TT(SYMBOLS)" transform="translate(885.8, 602.0) rotate(-44.00)">
       <rect class="keycap key-layer" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">TT</text>
+      <text class="key-sub" x="0" y="-12" data-label="small">TT</text>
       <text class="key-label" x="0" y="7">SYM</text>
     </g>
     <g id="key-63" data-side="R" data-kc="KC_SPC" transform="translate(958.8, 542.0) rotate(-32.00)">
@@ -357,12 +357,12 @@
     </g>
     <g id="key-68" data-side="L" data-kc="SH_OS" transform="translate(448.0, 581.0) rotate(12.00)">
       <rect class="keycap key-mod" x="-37.0" y="-28.0" width="74.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">SH</text>
+      <text class="key-sub" x="0" y="-12" data-label="small">SH</text>
       <text class="key-label-sm" x="0" y="7">1-Shot</text>
     </g>
     <g id="key-69" data-side="L" data-kc="KC_KP_ENTER" transform="translate(538.0, 617.0) rotate(32.00)">
       <rect class="keycap key-mod" x="-28.0" y="-28.0" width="56.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">KP</text>
+      <text class="key-sub" x="0" y="-12" data-label="small">KP</text>
       <text class="key-label-sm" x="0" y="7">Enter</text>
     </g>
     <g id="key-70" data-side="L" data-kc="KC_LSFT" transform="translate(614.0, 680.0) rotate(44.00)">
@@ -379,7 +379,7 @@
     </g>
     <g id="key-73" data-side="R" data-kc="TT(RSTHD)" transform="translate(1088.8, 581.0) rotate(-12.00)">
       <rect class="keycap key-layer" x="-37.0" y="-28.0" width="74.0" height="56.0" rx="6" ry="6" />
-      <text class="key-sub" x="0" y="-12">TT</text>
+      <text class="key-sub" x="0" y="-12" data-label="small">TT</text>
       <text class="key-label" x="0" y="7">Base</text>
     </g>
     </g>
