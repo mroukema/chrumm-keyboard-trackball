@@ -23,6 +23,8 @@ The layer svgs are in [qmk-keymap-hud-hub](https://github.com/mroukema/qmk-keyma
 
 Each layer svg and template has an invisible `layer-display` group above the trackball. It marks where the [keymap HUD](https://github.com/mroukema/qmk-keymap-hud) can put the layer names, and its `data-flow` says which way they run. In the same way, an invisible `lock-display` group below the trackball marks where it can show Caps Lock and the other locks, and an invisible `legend-display` group to the right of the board, outside the drawing, marks where it can put the legend, and its `data-flow` says which way that runs. All three can have a `data-align` of `start`, `center` or `end`, which says where the contents go when they don't fill the area. The locks are centered. An invisible `resize-handles` group marks where it puts the handles to resize its window, and sets their colors and the width of their border.
 
+`data-hud-schema` on the `<svg>` element of each layer svg and template is the [version of the HUD's rules](https://github.com/mroukema/qmk-keymap-hud-hub/blob/main/guide.md#schema-version) for these tags. Keep it when you start a drawing from a template.
+
 The layer svgs and the grid must match the keymap in [qmk_userspace](https://github.com/mroukema/qmk_userspace). To check that before each push, run `git config core.hooksPath .githooks` once in your clones of both. It needs the [check in qmk_userspace](https://github.com/mroukema/qmk_userspace/blob/mroukema-dev-hud/tools/drawings/readme.md#before-each-push).
 
 v2.1 RSTHD Layer
