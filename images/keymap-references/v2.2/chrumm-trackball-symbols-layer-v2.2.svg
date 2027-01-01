@@ -31,6 +31,9 @@
   <g id="layer-display" data-flow="bottom-up">
     <rect x="712" y="157.2" width="112.8" height="290" fill="none" />
   </g>
+  <g id="lock-display" data-flow="left-right">
+    <rect x="668.4" y="692" width="200" height="48" fill="none" />
+  </g>
   <g id="legend-display" data-flow="top-down">
     <rect x="1493" y="80" width="300" height="350" fill="none" />
   </g>
